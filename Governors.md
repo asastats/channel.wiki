@@ -60,5 +60,6 @@ Blackglade / - / [Open Letter](https://github.com/asastats/dao-discussion/discus
 
 For the following members their governor seat votes have not yet been allocated:
 
+Mrs. Scholtz / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 barnji / [@barnjamin](https://github.com/barnjamin) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 JasonW / [@JasonWeathersby](https://github.com/JasonWeathersby) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
