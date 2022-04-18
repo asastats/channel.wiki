@@ -56,7 +56,7 @@ Astylz / [@Astylz](https://github.com/Astylz) / [Open Letter](https://github.com
 TemiTope 🏆 / [@Temitopeishola](https://github.com/Temitopeishola) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 AllinQuinn / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 TheShaman / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
-Blackglade / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  /[Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
+Blackglade / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1) ([Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9))
 
 For the following members their governor seat votes have not yet been allocated:
 
