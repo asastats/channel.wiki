@@ -11,7 +11,7 @@ bear1bear2bear3 / [@bear1bear2bear3](https://github.com/bear1bear2bear3) / [Open
 Investordooh / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 DragMZ / [@dragmz](https://github.com/dragmz) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Jeremy V / [@jeremyv3](https://github.com/jeremyv3) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
-AlgoRhythMatic / @AlgoRhythMatic / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
+AlgoRhythMatic / [@AlgoRhythMatic](https://github.com/AlgoRhythMatic) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 Babbexx22 / [@Babbexx22](https://github.com/Babbexx22) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 SCN9A /  [@SCN9A](https://github.com/SCN9A) / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 PonziCream / [@rom1henry](https://github.com/rom1henry) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
