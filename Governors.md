@@ -29,7 +29,7 @@ Kenny_Bunkport / - / [Open Letter](https://github.com/asastats/dao-discussion/di
 Aloysius / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 pitofsuccess / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Bamidooh / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
-u/Unohim / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
+Unohim / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 Coffee🦎 / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Mikkey / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 squallara / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
