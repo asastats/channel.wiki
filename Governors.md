@@ -22,7 +22,7 @@ Papa Noff / - / [Open Letter](https://github.com/asastats/dao-discussion/discuss
 UncleDooom / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 palancelot / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 RandomTask / [@RanTask](https://github.com/RanTask) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
-001faaiz / - / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
+001faaiz / [001faaiz](https://github.com/001faaiz) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 rach / [@Rach-toomuchgoogling](https://github.com/Rach-toomuchgoogling) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 Lario / [@lario0913](https://github.com/lario0913) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Kenny_Bunkport / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
