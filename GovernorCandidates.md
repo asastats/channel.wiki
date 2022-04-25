@@ -21,6 +21,7 @@ Right now our focus is on transforming our Discord into a place for casual gathe
 
 - your comments in the [Channel discussions](https://github.com/asastats/channel/discussions) are thoughtful and add value
 - you provide feature requests and bug reports to our [issue tracker](https://github.com/asastats/channel/issues) that are going to be resolved
+- you provide feature requests and bug reports (that are going to be resolved) in our community channels
 - you create issues in our [issue tracker](https://github.com/asastats/channel/issues) (that are going to be resolved) from the other people's feature requests and bug reports posted in our community channels or elsewhere
 - you have an idea for a game or channel in our Discord and it turns out to become a popular one
 - you have an idea for a game or topic in our subreddit and it turns out to become a popular one
