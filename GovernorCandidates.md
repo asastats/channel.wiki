@@ -2,9 +2,15 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ## DAO governors candidates
 
+### ASA Stats community
+
 Sammyspeed / [@Sammyspeed75](https://github.com/Sammyspeed75)  
 kerrilija / -  
 Bam18000 / [@Bam18000](https://github.com/Bam18000)  
+
+### Algorand community
+
+u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo) 
 
 ## Candidates for governors seat votes update 
 
