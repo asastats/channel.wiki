@@ -26,6 +26,7 @@ These two lists are going to be populated based on activity in the [Channel](htt
 Right now our focus is on transforming our Discord into a place for casual gatherings and profiling the Channel as a place for every formal communication. No strict criteria are defined for getting a seat or an update but expect to find yourself on one of these lists if:
 
 - your comments in the [Channel discussions](https://github.com/asastats/channel/discussions) are thoughtful and add value
+- your comments in the [voting dApp discussion(s)](https://github.com/asastats/channel/discussions) are thoughtful and add value
 - you provide feature requests and bug reports to our [issue tracker](https://github.com/asastats/channel/issues) that are going to be resolved
 - you provide feature requests and bug reports (that are going to be resolved) in our community channels
 - you create issues in our [issue tracker](https://github.com/asastats/channel/issues) (that are going to be resolved) from the other people's feature requests and bug reports posted in our community channels or elsewhere
