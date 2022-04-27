@@ -18,6 +18,7 @@ SCN9A / [@SCN9A](https://github.com/SCN9A) / [Update 2021-12-12](https://github.
 DragMZ / [@dragmz](https://github.com/dragmz) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 AlgoRhythMatic / [@AlgoRhythMatic](https://github.com/AlgoRhythMatic) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 motuwagon / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
+bear1bear2bear3 / [@bear1bear2bear3](https://github.com/bear1bear2bear3) / [Open Letter](https://github.com/asastats/dao-discussion
 
 ## Description
 
