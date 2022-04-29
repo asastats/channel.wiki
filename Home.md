@@ -1,4 +1,4 @@
-[ASA Stats Discussions](Discussions)
+[ASA Stats discussions](Discussions)
 
 [DAO governors](Governors)
 
