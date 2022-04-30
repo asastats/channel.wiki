@@ -7,3 +7,5 @@
 [Governor seat update candidates](GovernorCandidates)
 
 [ASA Stats Goals](Goals)
+
+[Airdrop qualifiers](AirdropQualifiers)
