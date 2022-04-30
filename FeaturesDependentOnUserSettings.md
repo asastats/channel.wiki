@@ -1,0 +1,72 @@
+-----
+### Preferred block explorer (AlgoExplorer, AlgoScan, )
+INTERNAL REQUEST
+
+-----
+
+### Show values in a currency user selects
+
+https://discord.com/channels/906917846754418770/908054304332603402/908719114577674261
+https://discord.com/channels/906917846754418770/908054304332603402/909933930835243008
+
+Requires user settings page and off-chain provider for API.
+
+-----
+
+### Hide ASA user selects
+
+https://discord.com/channels/906917846754418770/908054304332603402/929620702661869601
+> A check box should be available to hide some ASA ID
+
+-----
+
+### Hide ASA having value below specified amount in ALGO
+
+https://discord.com/channels/906917846754418770/908054304332603402/929620702661869601
+
+> A check box should be available to display some Asa that are below a specific amount of algo.. For example if an Asa is below 1 algo, if user check the box it will hide all the ASA that below 1algo in value. But this should be an optional. 
+
+-----
+
+### Provide link(s) for opt-out from ASA and dApps
+
+INTERNAL + pitofsuccess comment on Discord
+
+For example:
+ `https://algoxnft.com/address/{{ address }}`
+
+-----
+
+### Algo/USD price should be displayed together without using toggle
+
+https://discord.com/channels/906917846754418770/909644144635416626/936597836483670036
+> Can we make the "10 ALGO" display both ALGO and USD (i.e. 10 ALGO / 9.5 USD)? I'm lazy and don't really want to move the mouse to display the tooltip / use the ALGO-USD switch.
+
+-----
+
+### NFTs placed below ASAs
+
+https://www.reddit.com/r/asastats/comments/th0fp1/comment/i15o8kv/?utm_source=share&utm_medium=web2x&context=3
+> Really prefer NFTs BELOW my ASAs.
+
+-----
+
+### Charts placed between NFTs and ASAs on mobile
+
+https://discord.com/channels/906917846754418770/915342738201931836/954403523884359680
+> Personal preference but on mobile vertical I would like asa's and nft broken up with pie charts in the middle.
+ 
+-----
+
+### USD on hover
+
+https://discord.com/channels/906917846754418770/908054304332603402/912101526581940334
+> Could you allow users to see USD value of individual assets in the table at the bottom of a person's address by hovering over? I can hover over the total algo value at the top and get USD value, but not at table below. I do see the button to switch between Algo <-> USD but would be nice to also have the hover
+
+-----
+
+### Mask values with asterisk
+
+https://discord.com/channels/906917846754418770/908054304332603402/917518527483756594
+> Is it possible to have a button that replaces/hide the amounts with  many * like many other portofolios do? 
+
