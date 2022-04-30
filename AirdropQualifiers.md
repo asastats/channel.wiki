@@ -1,5 +1,9 @@
 Here are listed the Airdrop qualifiers (as defined in [our Whitepaper](https://www.asastats.com/whitepaper.pdf)) who haven't yet received their airdrops. From now on, only this page will be updated after the airdrops are allocated.
 
+In order to receive your airdrop, please first opt-in for the ASA Stats Token (ID 393537671).
+
+After that send a DM with your public Algorand address to an admin in the related community channel (DM to @asastatscom for Twitter, respectively to the ASA Stats subreddit's mod mail if you are on the Reddit list below).
+
 ## Discord qualifiers
 
 TBA
