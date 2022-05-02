@@ -6,7 +6,161 @@ After that send a DM with your public Algorand address to an admin in the relate
 
 ## Discord qualifiers
 
-TBA
+[Original post](https://discord.com/channels/906917846754418770/913195994408177665/917174198785421392).
+
+$MEME Free Wrld#4175  
+$MEME|GOODNESS#6701  
+_ejikevictor#9819  
+_nickname#5656  
+Aanu John#6557  
+Abaola#4479  
+abayomi#7035  
+Abiolaj#6539  
+AdemolaMachalaJnr#8024  
+AdeOla#8277  
+AjaOne#0024  
+Akins#8833  
+akinsola#0432  
+AlgoApes#2260  
+AlgorAndi#5471  
+Awe4luv#6407  
+bamdell2020#6084  
+batido6#4380  
+beaunty#2795  
+Bee_elm#1436  
+Blackzz#6355  
+brightestone#7647  
+bullseye#6019  
+BUSTOL-FLAMEMEGO#5973  
+Charlse#8859  
+colocococo#4028  
+Cryptollin#4827  
+Cryptoreactive#2684  
+Dami98bamiji#7591  
+danielv44#6162  
+dbass#4873  
+dblaze#7363  
+De_Emmanuel#3335  
+Deopama#5319  
+Dhurcas#2549  
+dollarwise#7078  
+Dordano#9895  
+druids#1957  
+duong2k3#3140  
+Ebullient#8276  
+egbeocha#7603  
+Emily Conway#1916  
+emirateman#4125  
+erebus#6258  
+ernase#0157  
+Exploits99#8957  
+felixbern#7840  
+future#1611  
+Ganz#2964  
+Germini#5323  
+habil#9558  
+hamlit#6225  
+Harrischill#7728  
+Hndrixx#4822  
+hotbaba#9281  
+hydee98#3308  
+Ibroyaz1#9825  
+Idris#2854  
+Idxtra#6324  
+igwillions#3332  
+ill_liam#1257  
+internetloaded#9218  
+Isaac Mundeogoen#3457  
+isaacoptional#1899  
+ismailbello150#6881  
+J$Q#7243  
+JackG#2681  
+jay brown#6363  
+Jordan#5054  
+judgee#0362  
+Juskieben#9106  
+kbars#2628  
+kcyoung#9604  
+kglee#9909  
+KingPhad#1765  
+Kitihassan#4689  
+klevermichael#3413  
+kosta#3558  
+kunzy#7154  
+LAREEZY#4965  
+lildrake25#7399  
+Lukzy#1581  
+ajbaba#4665  
+MarcCrypt#9353  
+Marveh#6691  
+Maximus#8036  
+mbolaji2#8283  
+Michael redmi1#3969  
+MidasGold#7400  
+Miguel_Fx#4636  
+mn1985#3655  
+Mr Francis#7450  
+Mr. Dr. Prof. Papagiorgio#8172  
+mrpace1984#8890  
+muftykhalil#6566  
+NgExplorer#6866  
+nifiz19#0564  
+niyipo#8047  
+No name#3881  
+nurudeen383#1203  
+obagz#1671  
+Oladapsayo#2936  
+oliver.#0584  
+omina#4343  
+Opajunior#0140  
+Ozormartins#8552  
+Pablo Castelo#9992  
+pacsluxury#5854  
+palancelot#5455  
+paullyy#8322  
+Peyerit#1088  
+pilotJ#0829  
+pnd83#3845  
+putobush#5507  
+Reckoner#0064  
+remi#3803  
+robert_paulson#6101  
+Rozalyn0023#8445  
+rubylawren#0303  
+RushingJaws#5521  
+saascope#8781  
+Salvatore#0078  
+Samii#9353  
+samj#3063  
+seun#0573  
+Sheba Frost#0889  
+shimakaru#8597  
+simonsleek#2582  
+slimjim#8468  
+Sloth_Baam#6344  
+sortr#1903  
+Steve OG#9356  
+stingle92#1145  
+Stryka#4218  
+T4Toy#1787  
+taitoys#5910  
+Tayoakosile#1032  
+TD#2167  
+The Shades#7008  
+Timslicky90#3053  
+tomt⎉ks#1007  
+Toshoteekay#5152  
+tosin7a#8944  
+Troct#2436  
+tt4cute#4446  
+twirtle2#8517  
+UkogSama#8255  
+veerich#7430  
+Verarchen#6422  
+Vicmeek#4648  
+virtuasian#3931  
+willgood#4316  
+YDA#4140  
 
 ## Reddit qualifiers
 
