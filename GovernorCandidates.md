@@ -19,6 +19,7 @@ DragMZ / [@dragmz](https://github.com/dragmz) / [Open Letter](https://github.com
 AlgoRhythMatic / [@AlgoRhythMatic](https://github.com/AlgoRhythMatic) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 motuwagon / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 bear1bear2bear3 / [@bear1bear2bear3](https://github.com/bear1bear2bear3) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
+moloch10 / [@moloch10](https://github.com/moloch10) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 
 ## Description
 
