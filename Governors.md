@@ -17,7 +17,7 @@ SCN9A / [@SCN9A](https://github.com/SCN9A) / [Update 2021-12-12](https://github.
 PonziCream / [@rom1henry](https://github.com/rom1henry) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 moloch10 / [@moloch10](https://github.com/moloch10) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Algo_HQ / [@MGHQ-YT1](https://github.com/MGHQ-YT1) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
-motuwagon / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
+motuwagon / [@Motuwagon](https://github.com/Motuwagon) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Papa Noff / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 UncleDooom / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 palancelot / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
