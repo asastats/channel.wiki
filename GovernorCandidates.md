@@ -6,6 +6,7 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 Sammyspeed / [@Sammyspeed75](https://github.com/Sammyspeed75)  
 kerrilija / [@kerrilija](https://github.com/kerrilija)  
+ym982 / -  
 Bam18000 / [@Bam18000](https://github.com/Bam18000)  
 
 ### Algorand community
