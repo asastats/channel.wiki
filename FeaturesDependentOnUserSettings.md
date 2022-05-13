@@ -74,3 +74,8 @@ https://discord.com/channels/906917846754418770/908054304332603402/9121015265819
 https://discord.com/channels/906917846754418770/908054304332603402/917518527483756594
 > Is it possible to have a button that replaces/hide the amounts with  many * like many other portofolios do? 
 
+-----
+
+### ASA sorting options (Values, absolute values)
+https://github.com/asastats/channel/discussions/66#discussion-4063820
+> Absolute value highlights the largest amount regardless of (owned/borrowed) which is as important as sorting values. How feasible it is to provide these two options as a feature?
