@@ -26,7 +26,7 @@ RandomTask / [@RanTask](https://github.com/RanTask) / [Update 2022-03-30](https:
 rach / [@Rach-toomuchgoogling](https://github.com/Rach-toomuchgoogling) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 Lario / [@lario0913](https://github.com/lario0913) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Kenny_Bunkport / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
-Aloysius / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
+Aloysius / [@Weikel](https://github.com/Weikel) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 pitofsuccess / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Bamidooh / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 Unohim / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
