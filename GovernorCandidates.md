@@ -11,7 +11,8 @@ Bam18000 / [@Bam18000](https://github.com/Bam18000)
 
 ### Algorand community
 
-u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo) 
+u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)  
+smedury / [@smedury](https://github.com/smedury)  
 
 ## Candidates for governors seat votes update 
 
