@@ -79,3 +79,11 @@ https://discord.com/channels/906917846754418770/908054304332603402/9175185274837
 ### ASA sorting options (Values, absolute values)
 https://github.com/asastats/channel/discussions/66#discussion-4063820
 > Absolute value highlights the largest amount regardless of (owned/borrowed) which is as important as sorting values. How feasible it is to provide these two options as a feature?
+
+-----
+
+### Preferred name service provider
+https://discord.com/channels/906917846754418770/910524302531649566/983347805177409596
+> What do you think of allowing the user to set a preferred/default service they wish to search for. Anything to reduce the number of clicks and steps to searching a particular address. Majority of users are on nfd and those that have a registered domain on ANS will most likely have a corresponding one on NFD so I find it pointless as a consumer
+
+
