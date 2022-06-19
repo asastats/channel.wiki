@@ -86,4 +86,13 @@ https://github.com/asastats/channel/discussions/66#discussion-4063820
 https://discord.com/channels/906917846754418770/910524302531649566/983347805177409596
 > What do you think of allowing the user to set a preferred/default service they wish to search for. Anything to reduce the number of clicks and steps to searching a particular address. Majority of users are on nfd and those that have a registered domain on ANS will most likely have a corresponding one on NFD so I find it pointless as a consumer
 
+-----
+
+### Preferred price per unit algorithm
+https://github.com/asastats/channel/discussions/140#discussioncomment-2980523
+> > > For me using the price from a pool that has got the biggest ASA-Algo liquidity sounds like the most logical approach.  
+
+> > Using some kind of mean or average from all of them can probably prevent some of the issues a single source can have (like if it has got the biggest liquidity, but that's just 25% of all liquidity)
+
+> Let it be a user setting then.
 
