@@ -4,24 +4,15 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ### ASA Stats community
 
-Sammyspeed / [@Sammyspeed75](https://github.com/Sammyspeed75)  
-kerrilija / [@kerrilija](https://github.com/kerrilija)  
 ym982 / -  
 Bam18000 / [@Bam18000](https://github.com/Bam18000)  
 
 ### Algorand community
 
 u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)  
-smedury / [@smedury](https://github.com/smedury)  
 
 ## Candidates for governors seat votes update 
 
-SCN9A / [@SCN9A](https://github.com/SCN9A) / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
-DragMZ / [@dragmz](https://github.com/dragmz) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
-AlgoRhythMatic / [@AlgoRhythMatic](https://github.com/AlgoRhythMatic) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
-motuwagon / [@Motuwagon](https://github.com/Motuwagon) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)    
-bear1bear2bear3 / [@bear1bear2bear3](https://github.com/bear1bear2bear3) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
-moloch10 / [@moloch10](https://github.com/moloch10) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 
 ## Description
 
