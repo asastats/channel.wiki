@@ -12,6 +12,4 @@ https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization
 
 [ASA Stats Goals](Goals)
 
-[The ASA Stats Anti-shill Philosophy](AntiShillPhilosophy)
-
 [Airdrop qualifiers](AirdropQualifiers)
