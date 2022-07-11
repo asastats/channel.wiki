@@ -48,6 +48,7 @@ brunoC / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/disc
 Mrsodiq / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 rhazkid55 / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 @samuel_aniss / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
+Sammyspeed75 / - / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)
 
 ## Algorand community
 
