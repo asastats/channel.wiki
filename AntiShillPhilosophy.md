@@ -1,4 +1,4 @@
-The philosophy described below had been valid in the first 9 months of the ASA Stats project where there hadn't been any defined plans for the project's monetization. Our intention was to avoid artificial influence on the token price without a real/solid background as the token hadn't gad any utility in that period.
+The philosophy described below had been valid in the first 9 months of the ASA Stats project when there hadn't been any defined plans for the project's monetization. Our intention was to avoid artificial influence on the token price without a real/solid background as the token hadn't gad any utility in that period.
 
 As of July 2022. and publishing of the [ASA Stats Utilization](https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization) document, the following philosophy is abandoned by the ASA Stats.
 
