@@ -1,4 +1,4 @@
-<sub>Draft v0.1.0 - July 10th, 2022</sub>
+<sub>Draft v0.1.1 - July 10th, 2022</sub>
 
 Every ASA Stats functionality is going to have a pre-defined permission level. In order to access some functionality, a user's level of a privilege granted has to meet the functionality's permission level.
 
@@ -61,7 +61,7 @@ An introduction configuration for all the subscription tiers is shown in the tab
 | Supply (per month)            | 5,000  | 50,000             | 500,000            | 5,000,000            |
 | Bonus for yearly subscription | -      | 20%                | 20%                | 20%                  |
 | Total supply for year         | 60,000 | 500,000            | 5,000,000          | 50,000,000           |
-| Staking rewards               | 30,000 | 214,285.714286     | 4,375,000          | 40,000,000           |
+| Refund                        | 30,000 | 214,285.714286     | 4,375,000          | 40,000,000           |
 | Total cost for year           | 30,000 | 220,992.926164     | 463,196.601125     | 6,763,932.022500     |
 | Governance seat votes         | -      | **64,721.359550**  | **161,803.398875** | **3,236,067.977500** |
 
@@ -86,7 +86,7 @@ The exact process for updating an existing supplied amount is yet to be discusse
 
 - One-time update
 
-  Users are able to make a one-time update to their subscription programs, resulting in a permission level increase for the next 30 days. Such a one-time update doesn't affect the governance votes, nor the user's funds staking rewards.
+  Users are able to make a one-time update to their subscription programs, resulting in a permission level increase for the next 30 days. Such a one-time update doesn't affect the governance votes, nor the user's refunding.
 
 
 # Subscription tiers
@@ -168,6 +168,10 @@ The subscribers are able to use the following functionalities on top of the Asas
   - unstake, claim, remove liquidity and sell
 
     For the LP tokens locked in a farming program.
+
+  - buy
+
+    For this functionality to be possible, we're going to add some functionalities into the API that is not applicable to show on the website.
 
 - possibility to select all the available user widgets that fit under the subscription tier amount
 
