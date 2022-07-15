@@ -31,3 +31,5 @@ https://discord.com/channels/906917846754418770/908054304332603402/9975658153123
 https://discord.com/channels/906917846754418770/908054304332603402/926140457753395221
 
 > A widget to display token rewards and other stats that some NFT projects payout for holding. 
+
+NOTE from ipaleka: "we would prefer a common widget for all providers if possible."
