@@ -15,3 +15,10 @@ https://discord.com/channels/906917846754418770/908054304332603402/9552374711621
 
 https://discord.com/channels/906917846754418770/908054304332603402/958494769791766528
 > Maybe another widget helps users add liquidity to one or multiple LPs through a single interface? ...and while you're doing that, why not let them also add liquidity any/all those platforms at once?
+
+-----
+
+### DeFi Utilization Rate Display / Calculator
+
+https://discord.com/channels/906917846754418770/908054304332603402/997131707390119936
+> A widget to display current utilization rate with the ability to modify values to recalculate said rate.
