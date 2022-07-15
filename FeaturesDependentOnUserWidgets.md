@@ -22,3 +22,12 @@ https://discord.com/channels/906917846754418770/908054304332603402/9584947697917
 
 https://discord.com/channels/906917846754418770/908054304332603402/997131707390119936
 > A widget to display current utilization rate with the ability to modify values to recalculate said rate.
+
+-----
+
+### Display token rewards for holding NFTs
+
+https://discord.com/channels/906917846754418770/908054304332603402/997565815312355338
+https://discord.com/channels/906917846754418770/908054304332603402/926140457753395221
+
+> A widget to display token rewards and other stats that some NFT projects payout for holding. 
