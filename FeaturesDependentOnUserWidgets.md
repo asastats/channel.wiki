@@ -25,7 +25,7 @@ https://discord.com/channels/906917846754418770/908054304332603402/9971317073901
 
 -----
 
-### Display token rewards for holding NFTs
+### Display token rewards and other stats for holding NFTs
 
 https://discord.com/channels/906917846754418770/908054304332603402/997565815312355338
 https://discord.com/channels/906917846754418770/908054304332603402/926140457753395221
