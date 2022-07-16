@@ -33,3 +33,13 @@ https://discord.com/channels/906917846754418770/908054304332603402/9261404577533
 > A widget to display token rewards and other stats that some NFT projects payout for holding. 
 
 NOTE from ipaleka: "we would prefer a common widget for all providers if possible."
+
+-----
+
+### Display top X accounts in a pool/farm
+
+https://discord.com/channels/906917846754418770/908054304332603402/995038655125127391
+> I'd love it if you added a feature where you could see the top X accounts in any of the Humble Pools/Farms
+
+https://discord.com/channels/906917846754418770/908054304332603402/997867711990354032
+> We'll decide about the exact implementation during the development, but as it seems now, a common widget for all providers sounds like the best fit. A user will probably be able to select one or multiple providers, set that `X` value, and then on the address page those top X will be shown - either in the related asset's section or on top/bottom, or maybe only if user participates in the pool/farm (like a distribution section).
