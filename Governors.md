@@ -48,6 +48,7 @@ brunoC / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/disc
 Mrsodiq / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 rhazkid55 / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 @samuel_aniss / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
+kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
 Sammyspeed / [@Sammyspeed75](https://github.com/Sammyspeed75) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)
 
 ## Algorand community
@@ -57,7 +58,9 @@ Astylz / [@Astylz](https://github.com/Astylz) / [Open Letter](https://github.com
 TemiTope 🏆 / [@Temitopeishola](https://github.com/Temitopeishola) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 AllinQuinn / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 TheShaman / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
-Blackglade / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1) ([Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9))
+Blackglade / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1) ([Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9))  
+SaiM / [@smedury](https://github.com/smedury) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1) ([Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12))  
+
 
 For the following members their governor seat votes have not yet been allocated:
 
