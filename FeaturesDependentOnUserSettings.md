@@ -96,3 +96,15 @@ https://github.com/asastats/channel/discussions/140#discussioncomment-2980523
 
 > Let it be a user setting then.
 
+
+-----
+
+### Amount in the address page document's title
+
+https://discord.com/channels/906917846754418770/908054304332603402/1000894023562706954
+> the document title could include the currently loaded wallet(s) balance so the page doesn't have to stay on top to be able to track.
+![unknown](https://user-images.githubusercontent.com/49662536/180668788-d22a74b3-1c2b-4c16-8abf-14bfb2bc2042.png)
+
+-----
+
+
