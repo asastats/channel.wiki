@@ -54,9 +54,9 @@ It is yet to be discussed about subscription canceling, but this draft suggests 
 
 This draft doesn't define a process for downgrading a subscription and it is expected that the ASA Stats discussions in the future define a policy for such cases and that this document will be updated by such a policy.
 
-An introduction configuration for all the subscription tiers is shown in the table below: Intro, Asastatser, Trader, and Cluster. The final amounts are yet to be confirmed in further discussions. It is possible that the defined amounts change during the first year, but it is expected that an introduced change always benefits the subscribers.
+An introduction configuration for all the subscription tiers is shown in the table below: Intro, Asastatser, Professional, and Cluster. The final amounts are yet to be confirmed in further discussions. It is possible that the defined amounts change during the first year, but it is expected that an introduced change always benefits the subscribers.
 
-|                               | Intro  | Asastatser         | Trader             | Cluster              |
+|                               | Intro  | Asastatser         | Professional       | Cluster              |
 | :---                          | :---:  | :---:              | :---:              | :---:                |
 | Supply (per month)            | 5,000  | 50,000             | 500,000            | 5,000,000            |
 | Bonus for yearly subscription | -      | 20%                | 20%                | 20%                  |
@@ -129,9 +129,9 @@ The subscribers are able to use the following functionalities on top of the Intr
 - possibility to select and use a website theme from the initial set
 
 
-## Trader
+## Professional
 
-**Trader** is a tier for trading professionals and hobbyists, as well as for other Algorand enthusiasts who want to take advantage of the possibilities this tier offers. Among other things, this tier brings advanced user widgets suitable for ASA trading in real-time.
+**Professional** is a tier for trading professionals and hobbyists, as well as for other Algorand enthusiasts who want to take advantage of the possibilities this tier offers. Among other things, this tier brings advanced user widgets suitable for ASA trading in real-time.
 
 The subscribers are able to use the following functionalities on top of the Asastatser tier set of the ASA Stats functionalities:
 
@@ -184,7 +184,7 @@ The subscribers are able to use the following functionalities on top of the Asas
 
 **Cluster** is a tier most suitable for professional developers and other IT companies ready to use ASA Stats resources for providing complete software solutions to their users by using the ASA Stats API.
 
-The subscribers are able to use the following functionalities on top of the Trader tier set of the ASA Stats functionalities:
+The subscribers are able to use the following functionalities on top of the Professional tier set of the ASA Stats functionalities:
 
 - up to twenty user bundles consisting of up to twenty addresses
 
