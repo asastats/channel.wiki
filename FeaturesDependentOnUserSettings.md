@@ -2,7 +2,7 @@ The following user feature requests depend on the implementation of the user set
 
 -----
 
-### Preferred block explorer (AlgoExplorer, AlgoScan, )
+### Preferred block explorer (AlgoExplorer, AlgoScan, AlgoNode, )
 
 INTERNAL REQUEST
 
