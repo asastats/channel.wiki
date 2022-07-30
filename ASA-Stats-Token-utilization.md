@@ -1,4 +1,4 @@
-<sub>Draft v0.1.1 - July 10th, 2022</sub>
+<sub>Draft v0.1.2 - July 27th, 2022</sub>
 
 Every ASA Stats functionality is going to have a pre-defined permission level. In order to access some functionality, a user's level of a privilege granted has to meet the functionality's permission level.
 
