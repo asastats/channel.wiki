@@ -107,4 +107,14 @@ https://discord.com/channels/906917846754418770/908054304332603402/1000894023562
 
 -----
 
+### Turn on and off borrowed amounts
 
+By @JTinvestsInYou in Twitter DM:
+
+> > > Hello! Just came to say I love the portfolio tracker! I am curious though, would it be easy enough to add a toggle to turn on and off borrowed amounts?
+
+> > Can you please explain what do you mean by toggling off borrowed amount? Do you mean of some kind of settings that will *hide* borrowed amounts and that way increase the accounts' total?
+
+> Yes just a button to be able to see the portfolio value with and without borrows included!
+
+-----
