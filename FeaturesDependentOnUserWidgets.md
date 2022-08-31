@@ -52,3 +52,11 @@ https://discord.com/channels/906917846754418770/908054304332603402/9978677119903
 https://discord.com/channels/906917846754418770/915342738201931836/999408752765718659
 > A new pie chart that shows LP, and where it's staked.
 > At a glance I can see which LP has most Algo tied up.  Clicking slice or hover show which platforms it's on and if in a farm.
+
+
+-----
+
+### Total amount kept in the wallet vs the total amount that is locked in a contract
+
+https://discord.com/channels/906917846754418770/915342738201931836/1014378173443604550
+> Feature suggestion: a quick summary that shows the total amount (algo or USD) kept in the wallet vs the total amount that is locked in a contract (staking/LP/farming)
