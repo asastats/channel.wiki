@@ -9,10 +9,13 @@ Bam18000 / [@Bam18000](https://github.com/Bam18000)
 
 ### Algorand community
 
+0xZer0 / -
 u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)  
 
 ## Candidates for governors seat votes update 
 
+AlgoRhythMatic / [@AlgoRhythMatic](https://github.com/AlgoRhythMatic) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
+kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
 
 ## Description
 
