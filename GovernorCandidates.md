@@ -2,6 +2,8 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ## DAO governors candidates
 
+Maru the Cat / -
+
 ### ASA Stats community
 
 ym982 / -  
