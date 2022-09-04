@@ -3,7 +3,7 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 ## DAO governors candidates
 
 Jay_m / -  
-Maru the Cat / -
+Maru the Cat / [@marucat27](https://github.com/marucat27)
 
 ### ASA Stats community
 
