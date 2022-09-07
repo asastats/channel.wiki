@@ -60,3 +60,12 @@ https://discord.com/channels/906917846754418770/915342738201931836/9994087527657
 
 https://discord.com/channels/906917846754418770/915342738201931836/1014378173443604550
 > Feature suggestion: a quick summary that shows the total amount (algo or USD) kept in the wallet vs the total amount that is locked in a contract (staking/LP/farming)
+
+-----
+
+### List of opt-ins in various dapps
+
+https://discord.com/channels/906917846754418770/915342738201931836/1017027804774281227
+> "captivated" algo:
+> 
+> Could we add a functionality that would provide us a list of opt-ins in various dapps that we made? Maybe include it in paid tier?
