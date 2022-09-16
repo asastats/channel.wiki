@@ -20,6 +20,7 @@ u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)
 AlgoRhythMatic / [@AlgoRhythMatic](https://github.com/AlgoRhythMatic) / [Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9)  
 kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
 Damo / [@Damolicious](https://github.com/Damolicious) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
+DragMZ / [@dragmz](https://github.com/dragmz) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 
 ## Description
 
