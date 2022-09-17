@@ -1,3 +1,4 @@
+by [SCN9A](https://github.com/SCN9A)
 
 In writing this posts, I was focused on highlighting the value of one of the functionalities and across the different subscription tiers. If the idea takes root, we can plan a similar content for other features. Please let me know what you think
 
