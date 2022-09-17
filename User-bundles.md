@@ -4,10 +4,10 @@ In writing this posts, I was focused on highlighting the value of one of the fun
 
 # User Bundles Functionality
 
-[ASA Stats Token Utilisation Document](https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization) demonstrates the advanced features of subscription tiers. The following aims to highlights use-cases of ASA Stats User bundle functionality. 
+[ASA Stats Token Utilization Document](https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization) demonstrates the advanced features of subscription tiers. The following aims to highlight the use-cases of ASA Stats User bundle functionality. 
 
-## What is User Bundles Functionality?
-User bundle functionality implies saving bundles in the user settings, as well as editing and changing the addresses in a bundle.
+## What is a User Bundles Functionality?
+A User bundle functionality implies saving bundles in the user settings, as well as editing and changing the addresses in a bundle.
 
 The functionality facilitates the valuation of ASA held in more than one wallet and the presentation of these assets in a single portfolio view.
 
