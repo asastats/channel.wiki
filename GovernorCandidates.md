@@ -13,6 +13,7 @@ Bam18000 / [@Bam18000](https://github.com/Bam18000)
 ### Algorand community
 
 0xZer0 / [@abhijitkrm](https://github.com/abhijitkrm)  
+An NFD representative /  
 u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)  
 
 ## Candidates for governors seat votes update 
