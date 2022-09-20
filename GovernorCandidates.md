@@ -2,10 +2,10 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ## DAO governors candidates
 
+### ASA Stats community
+
 Jay_m / -  
 Maru the Cat / [@marucat27](https://github.com/marucat27)
-
-### ASA Stats community
 
 ym982 / -  
 Bam18000 / [@Bam18000](https://github.com/Bam18000)  
@@ -14,6 +14,7 @@ Bam18000 / [@Bam18000](https://github.com/Bam18000)
 
 0xZer0 / [@abhijitkrm](https://github.com/abhijitkrm)  
 An NFD representative /  
+
 u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)  
 
 ## Candidates for governors seat votes update 
