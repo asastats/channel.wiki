@@ -118,3 +118,9 @@ By @JTinvestsInYou in Twitter DM:
 > Yes just a button to be able to see the portfolio value with and without borrows included!
 
 -----
+
+### ASA circulating supply information
+
+By Maru the Cat in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1021862793781198868):
+
+> Is it possible to add circulating supply after you select an ASA?  Currently total supply is shown
