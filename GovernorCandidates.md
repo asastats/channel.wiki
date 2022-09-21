@@ -12,8 +12,8 @@ Bam18000 / [@Bam18000](https://github.com/Bam18000)
 
 ### Algorand community
 
+patrick.algo /  [@pbennett](https://github.com/pbennett)  
 0xZer0 / [@abhijitkrm](https://github.com/abhijitkrm)  
-patrick.algo /  
 
 u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)  
 
