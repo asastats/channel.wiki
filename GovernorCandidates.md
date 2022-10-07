@@ -4,7 +4,8 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ### ASA Stats community
 
-Chirag / -
+@fredestante / [@fredestante](https://github.com/fredestante)  
+Chirag / -  
 ym982 / -  
 Bam18000 / [@Bam18000](https://github.com/Bam18000)  
 
