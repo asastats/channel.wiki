@@ -69,3 +69,10 @@ https://discord.com/channels/906917846754418770/915342738201931836/1017027804774
 > "captivated" algo:
 > 
 > Could we add a functionality that would provide us a list of opt-ins in various dapps that we made? Maybe include it in paid tier?
+
+-----
+
+### Spreadsheet-like presentation of addresses and their ASAs
+
+by jasonl999 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1028785949167067206)
+> one thing I'd like to see is a crosstab spreadsheet like thing that shows address as columns, and ASAs as rows.  So at a glance you can see which addresses have which ASAs. 
