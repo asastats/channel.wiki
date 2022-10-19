@@ -11,8 +11,8 @@ Bam18000 / [@Bam18000](https://github.com/Bam18000)
 
 ### Algorand community
 
-Urtho / 
-nullun / 
+Urtho /  
+nullun /  
 
 u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)  
 
