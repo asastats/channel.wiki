@@ -11,6 +11,11 @@ Chirag / -
 ym982 / -  
 Bam18000 / [@Bam18000](https://github.com/Bam18000)  
 
+## ASA Stats community titles change
+
+First Admin [@kerrilija](https://github.com/kerrilija)
+First Community Manager [@marucat27](https://github.com/marucat27)
+
 ### Algorand community
 
 Urtho /  
