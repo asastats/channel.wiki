@@ -25,6 +25,8 @@ u/bakerstirregular100 / [@Wageroo](https://github.com/Wageroo)
 
 ## Candidates for governors seat votes update 
 
+DragMZ / [@dragmz](https://github.com/dragmz)  
+AlgoRhythMatic / [@AlgoRhythMatic](https://github.com/AlgoRhythMatic)  
 
 ## Description
 
