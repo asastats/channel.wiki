@@ -6,6 +6,7 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 @fredestante / [@fredestante](https://github.com/fredestante)  
 Milesmile / [@BartleDooDerp](https://github.com/BartleDooDerp)  
+u/Aromatic-Ad3922 /  
 
 Chirag / -  
 ym982 / -  
