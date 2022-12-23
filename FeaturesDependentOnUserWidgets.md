@@ -79,7 +79,7 @@ by jasonl999 in [Discord](https://discord.com/channels/906917846754418770/908054
 
 -----
 
-### A widget with a total number of NFTs, NFds, and other selectable entries 
+### A widget with a total number of NFTs, NFDs, and other selectable entries 
 
 by @pin.algo on [Twitter]()
 > Excellent to see the division here. ... @asastatscom take note.  Very convenient for those of us that are invested in 
