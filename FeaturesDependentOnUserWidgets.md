@@ -76,3 +76,11 @@ https://discord.com/channels/906917846754418770/915342738201931836/1017027804774
 
 by jasonl999 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1028785949167067206)
 > one thing I'd like to see is a crosstab spreadsheet like thing that shows address as columns, and ASAs as rows.  So at a glance you can see which addresses have which ASAs. 
+
+-----
+
+### A widget with a total number of NFTs, NFds, and other selectable entries 
+
+by @pin.algo on [Twitter]()
+> Excellent to see the division here. ... @asastatscom take note.  Very convenient for those of us that are invested in 
+[@NFDomains](https://twitter.com/NFDomains)
