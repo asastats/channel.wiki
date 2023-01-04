@@ -49,7 +49,12 @@ Mrsodiq / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/dis
 rhazkid55 / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 @samuel_aniss / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
-Sammyspeed / [@Sammyspeed75](https://github.com/Sammyspeed75) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)
+Sammyspeed / [@Sammyspeed75](https://github.com/Sammyspeed75) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
+juniorbomb / [@juniorbomb](https://github.com/juniorbomb) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
+Maru the Cat / [@marucat27](https://github.com/marucat27) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
+@fredestante /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
+Milesmile / [@BartleDooDerp](https://github.com/BartleDooDerp) / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
+u/Aromatic-Ad3922 /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 
 ## Algorand community
 
@@ -60,6 +65,10 @@ AllinQuinn / - / [Open Letter](https://github.com/asastats/dao-discussion/discus
 TheShaman / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 Blackglade / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1) ([Update 2022-03-30](https://github.com/asastats/dao-discussion/discussions/9))  
 SaiM / [@smedury](https://github.com/smedury) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1) ([Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12))  
+patrick.algo / [@pbennett](https://github.com/pbennett) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
+0xZer0 / [@abhijitkrm](https://github.com/abhijitkrm) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
+Urtho /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
+nullun / / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 
 
 For the following members their governor seat votes have not yet been allocated:
