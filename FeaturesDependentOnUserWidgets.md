@@ -84,3 +84,11 @@ by jasonl999 in [Discord](https://discord.com/channels/906917846754418770/908054
 by @pin.algo on [Twitter](https://twitter.com/pin_algo/status/1606365330921918464):
 > Excellent to see the division here. ... @asastatscom take note.  Very convenient for those of us that are invested in 
 [@NFDomains](https://twitter.com/NFDomains)
+
+
+-----
+
+### Display top asset holders 
+
+https://twitter.com/timmyl3g3nd/status/1614040051066994689
+> @asastatscom since you have the best asset tracker I think it would be a good idea to have a top holders section. Algoexplorers is pointless once tokens move to lp or staking contracts.
