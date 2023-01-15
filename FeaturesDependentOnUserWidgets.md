@@ -90,5 +90,5 @@ by @pin.algo on [Twitter](https://twitter.com/pin_algo/status/160636533092191846
 
 ### Display top asset holders 
 
-https://twitter.com/timmyl3g3nd/status/1614040051066994689
+By [OUIchef](https://twitter.com/timmyl3g3nd) on [Twitter](https://twitter.com/timmyl3g3nd/status/1614040051066994689): 
 > @asastatscom since you have the best asset tracker I think it would be a good idea to have a top holders section. Algoexplorers is pointless once tokens move to lp or staking contracts.
