@@ -124,3 +124,14 @@ By @JTinvestsInYou in Twitter DM:
 By Maru the Cat in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1021862793781198868):
 
 > Is it possible to add circulating supply after you select an ASA?  Currently total supply is shown
+
+-----
+
+### Add ALGO to ASA chart
+
+By MochaNerd.algo in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1066707870038622260):
+
+> Good morning, I still can't get it over that fact that ALGO is separated from all other ASAs in portfolio calculations 
+> It's very counter-intuitive in my opinion
+> I understand the way Algorand was designed on a protocol level, but for portfolio calculations imo it doesn't make sense to have it separate. One pie chart is all we need imo, all ASAs including $ALGO should add up to 100%. The way it is now forces me to do extra math just to figure out my real portfolio percentages (edited)
+> Maybe if there was a toggle option in settings to include $ALGO in the the same pie chart?
