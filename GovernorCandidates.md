@@ -4,6 +4,8 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ### ASA Stats community
 
+MochaNerd.algo / -
+
 -----
 Chirag / -  
 ym982 / -  
