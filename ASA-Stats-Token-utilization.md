@@ -143,7 +143,7 @@ The subscribers are able to use the following functionalities on top of the Asas
 
 - user bundles naming and saving accessible by everybody
 
-  Subscribers are able to define a name for each of their bundles that is unique and accessible to every ASA Stats user. If a user defines a name for a bundle for example "nfts", then the bundle will be accessible under `https://www.asastats.com/nfts`. This functionality implies that the name has not been taken by some other subscriber of this or a higher tier. Also, a registered ANS/NFD name is prioritized over the user's bundle name.
+  Subscribers are able to define a name for each of their bundles that is unique and accessible to every ASA Stats user. If a user defines a name for a bundle for example "nfts", then the bundle will be accessible under `https://www.asastats.com/nfts`. This functionality implies that the name has not been taken by some other subscriber of this or a higher tier. Also, a registered NFD/ANS name is prioritized over the user's bundle name.
 
 - possibility to develop and publish ASA Stats user widgets
 
