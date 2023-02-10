@@ -208,6 +208,5 @@ The subscribers are able to use the following functionalities on top of the Prof
 
   Three working nodes in a separate Kubernetes cluster domain are guaranteed for the subscriber (conditionally).
 
-- 
 
   By increasing the subscription (up to double the tier amount), it is possible to deploy a separated Kubernetes cluster for the subscriber. Such a cluster can consist of up to five control planes and up to seven working nodes in a Kubernetes cluster in which three of the backup control planes can act as the additional three working nodes. It is expected that such a cluster brings a ten times bigger throughput than the current ASA Stats infrastructure is able to produce.
