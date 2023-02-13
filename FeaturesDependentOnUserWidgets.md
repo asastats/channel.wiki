@@ -100,3 +100,15 @@ By [OUIchef](https://twitter.com/timmyl3g3nd) on [Twitter](https://twitter.com/t
 
 By [Tony Daugherty](https://twitter.com/mrveng3ance) on [Twitter](https://twitter.com/mrveng3ance/status/1622331237359845381): 
 > Can you guys add a mass opt-out tool? Only accessible for those who hold xx amount of ASAStats? Hell, anything to help me find all of the contracts and apps I'm in would be appreciated!
+
+-----  
+
+### Include flair / tag / icon on each asset's row
+
+By moloch10 in [GitHub](https://github.com/asastats/channel/issues/85#issue-1242306277):
+> Each one would denote that asset's involved "activity."
+> 
+> For example: staking, liquidity, lending, borrowing.
+> 
+> Each tag can then be used in the filter to view those respective assets.
+https://github.com/asastats/channel/issues/85
