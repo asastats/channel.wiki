@@ -112,3 +112,11 @@ By moloch10 in [GitHub](https://github.com/asastats/channel/issues/85#issue-1242
 > 
 > Each tag can then be used in the filter to view those respective assets.
 https://github.com/asastats/channel/issues/85
+
+-----
+
+### Favorite ASA
+
+By sensorium in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1077862052774809650):
+
+> Any possibility to add Favorites tab? It would be nice to be able to choose certain ASAs to be displayed in a separate tab and possibly have live price tracking shown on every ASA next to the name so there would be no need to open each ASA separately. 
