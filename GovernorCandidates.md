@@ -18,6 +18,7 @@ Bam18000 / [@Bam18000](https://github.com/Bam18000)
 
 ### Algorand community
 
+Rylie / [@rylierueda](https://github.com/rylierueda)  
 johny.algo / -  
 agash.algo / -  
 
