@@ -123,7 +123,7 @@ By sensorium in [Discord](https://discord.com/channels/906917846754418770/908054
 
 -----
 
-### Tokens staking/farming options
+### User's tokens staking/farming available options
 
 By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1085316093712793733):
 
