@@ -1,5 +1,3 @@
-# How to use ASA Stats Channel
-
 ## Discussions
 
 - Learn how ASA Stats [Discussions](https://github.com/asastats/channel/wiki/Discussions) work  
