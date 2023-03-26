@@ -29,6 +29,9 @@ https://discord.com/channels/906917846754418770/908054304332603402/9282679398770
 
 > suggested as in implemented feature on the website (future) 
 
+https://discord.com/channels/906917846754418770/910524302531649566/1089577303048200233
+> Hey! Specifically, I’m trying to gather all of the smart contract addresses where tokens live for 1 primary wallet address so I can use it as a reference for tax reporting. I can lookup the addresses for things like Algofi’s vault, but for other things (Algofi and Folks Finance lending protocols are my real big issues) its difficult to dig in and figure out where those funds are stored. ASA Stats has been amazingly accurate when I’ve used it during the year (almost every day ) so was trying to see if there was a way to view addresses it had linked to my entered primary address (edited)
+
 -----
 
 ### Average APY for staking
