@@ -54,7 +54,12 @@ juniorbomb / [@juniorbomb](https://github.com/juniorbomb) / [Update 2022-09-23](
 Maru the Cat / [@marucat27](https://github.com/marucat27) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
 @fredestante /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 Milesmile / [@BartleDooDerp](https://github.com/BartleDooDerp) / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
+
+
+For the following members their governor seat votes have not yet been allocated:
+
 u/Aromatic-Ad3922 /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
+
 
 ## Algorand community
 
