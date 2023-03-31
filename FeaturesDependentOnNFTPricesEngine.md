@@ -2,7 +2,7 @@ The following user feature requests depend on the implementation of the beta NFT
 
 -----
 
-### Collection's floor price
+### Collections' floor price
 
 By DK+-x in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1091340329766113290):
 
