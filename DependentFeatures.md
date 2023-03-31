@@ -14,5 +14,8 @@ The following pages list users' requested features which depend on some other fu
 
 [Advance bundles](FeaturesDependentOnAdvanceBundles)
 
+[NFT prices engine](FeaturesDependentOnNFTPricesEngine)
+
+
 
  
