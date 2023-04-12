@@ -54,6 +54,12 @@ juniorbomb / [@juniorbomb](https://github.com/juniorbomb) / [Update 2022-09-23](
 Maru the Cat / [@marucat27](https://github.com/marucat27) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
 @fredestante /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 Milesmile / [@BartleDooDerp](https://github.com/BartleDooDerp) / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
+MochaNerd.algo /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+sealab2022 /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+DK+-x /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+q2ev /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+sensorium / [@Sensoriumx](https://github.com/Sensoriumx) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+ / [@Algoworm](https://github.com/Algoworm) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 
 
 For the following members their governor seat votes have not yet been allocated:
@@ -74,6 +80,9 @@ patrick.algo / [@pbennett](https://github.com/pbennett) / [Update 2022-09-23](ht
 0xZer0 / [@abhijitkrm](https://github.com/abhijitkrm) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
 Urtho /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 nullun / / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
+ / [@rylierueda](https://github.com/@rylierueda) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+johny.algo /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+agash.algo /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 
 
 For the following members their governor seat votes have not yet been allocated:
