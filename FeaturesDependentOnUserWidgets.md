@@ -138,3 +138,15 @@ By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/90805
 By dankster1 in [Discord](https://discord.com/channels/906917846754418770/915342738201931836/1080995942540509205):
 
 > Also, would there be a benefit to have ASA Stats announcements right on the ASA Stats main page so they can never be missed? Though I think cluttering the page could be bad as well.  It could make the project look more alive and active and maybe get more people to participate by engaging with the content?
+
+-----
+
+### Separate stablecoins and wrapped assets from ASAs
+
+By [@JerryShweet](https://twitter.com/JerryShweet) on [Twitter](https://twitter.com/JerryShweet/status/1646589554558640130):
+
+> Feature request for @asastatscom
+>
+> Separate stablecoins or wrapped assets from ASAs, or create a different category for them instead of bundling them up with ASAs.
+> 
+> I know they're technically ASAs but... You know.
