@@ -108,9 +108,10 @@ By [Tony Daugherty](https://twitter.com/mrveng3ance) on [Twitter](https://twitte
 By moloch10 in [GitHub](https://github.com/asastats/channel/issues/85#issue-1242306277):
 > Each one would denote that asset's involved "activity."
 > 
-> For example: staking, liquidity, lending, borrowing.
+> For example: staking, liquidity, lending, borrowing. In addition, a platform specific icon could be used next to each (i.e. a pact logo next to liquidity).
 > 
 > Each tag can then be used in the filter to view those respective assets.
+
 https://github.com/asastats/channel/issues/85
 
 -----
