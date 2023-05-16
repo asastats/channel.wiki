@@ -11,7 +11,7 @@ GamingToups / - / [Open Letter](https://github.com/asastats/dao-discussion/discu
 
 ### ASA Stats titleholders update 
 
-New community manager:
+New community manager:  
 Unohim / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)  
 
 
