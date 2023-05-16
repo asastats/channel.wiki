@@ -10,6 +10,10 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ## Candidates for governors seat votes update 
 
+GamingToups
+Unohim
+kerrilija
+
 
 ## Description
 
