@@ -3,8 +3,9 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 ## DAO governors candidates
 
 ### ASA Stats community
-  
+
 kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
+SCN9A / [@SCN9A](https://github.com/SCN9A) / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)   
 
 GamingToups / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 
