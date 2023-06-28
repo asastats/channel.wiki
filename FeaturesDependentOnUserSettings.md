@@ -143,3 +143,13 @@ By MochaNerd.algo in [Discord](https://discord.com/channels/906917846754418770/9
 By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1070542981536415785):
 
 > Can you please add NFD name(s) under the wallet address and make them all click to copy?
+
+
+
+-----
+
+### Ability to toggle off proxy pools.
+
+By Grinnmarr in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1123379431801622528):
+
+> I would love the ability to toggle off proxy pools.
