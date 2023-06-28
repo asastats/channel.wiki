@@ -6,7 +6,7 @@ Welcome ASA Stats Wiki
 
 - Learn about [ASA Stats Goals](https://github.com/asastats/channel/wiki/Goals)  
 - List of ASA Stats [DAO governors](https://github.com/asastats/channel/wiki/Governors) and [Governor seat update candidates](https://github.com/asastats/channel/wiki/GovernorCandidates)  
-- Learn about [ASA Stats Token utilization](https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization-)
+- Learn about [ASA Stats Token utilization](https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization)
 
 
 ## Project Development
