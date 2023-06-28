@@ -148,7 +148,7 @@ By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/90805
 
 -----
 
-### Ability to toggle off proxy pools.
+### Ability to toggle off proxy pools
 
 By Grinnmarr in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1123379431801622528):
 
