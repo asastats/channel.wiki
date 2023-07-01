@@ -125,6 +125,11 @@ By Maru the Cat in [Discord](https://discord.com/channels/906917846754418770/908
 
 > Is it possible to add circulating supply after you select an ASA?  Currently total supply is shown
 
+By DingusMungus in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1124742527455604797):
+
+> I had asked before, but worth trying again. I constantly use your app open vestige, just to see the circulating supply for each asa. Any chance you guys can add circulating supply as a number or percentage to the section below?
+
+
 -----
 
 ### Add ALGO to ASA chart
