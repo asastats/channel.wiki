@@ -14,6 +14,8 @@ Unohim / - / [Update 2021-12-12](https://github.com/asastats/dao-discussion/disc
 
 ### Algorand community
 
+Choppa / -  
+
 
 ## Candidates for governors seat votes update 
 
