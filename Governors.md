@@ -80,7 +80,7 @@ patrick.algo / [@pbennett](https://github.com/pbennett) / [Update 2022-09-23](ht
 0xZer0 / [@abhijitkrm](https://github.com/abhijitkrm) / [Update 2022-09-23](https://github.com/asastats/dao-discussion/discussions/13)  
 Urtho /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 nullun / / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
- / [@rylierueda](https://github.com/@rylierueda) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+Rylie / [@rylierueda](https://github.com/@rylierueda) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 johny.algo /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 agash.algo /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 
