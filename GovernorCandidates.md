@@ -22,6 +22,7 @@ Choppa / -
 
 kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
 SCN9A / [@SCN9A](https://github.com/SCN9A) / [Update 2021-12-12](https://github.com/asastats/dao-discussion/discussions/6)   
+ / [@Algoworm](https://github.com/Algoworm) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 
 GamingToups / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 
