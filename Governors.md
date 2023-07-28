@@ -60,6 +60,8 @@ DK+-x /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discus
 q2ev /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 sensorium / [@Sensoriumx](https://github.com/Sensoriumx) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
  / [@Algoworm](https://github.com/Algoworm) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+UltimateSideQuest /  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discussions/17)  
+robbie /  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discussions/17)  
 
 
 For the following members their governor seat votes have not yet been allocated:
@@ -83,6 +85,7 @@ nullun / / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discus
 Rylie / [@rylierueda](https://github.com/@rylierueda) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 johny.algo /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 agash.algo /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+Choppa /  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discussions/17)  
 
 
 For the following members their governor seat votes have not yet been allocated:
