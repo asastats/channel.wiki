@@ -8,6 +8,8 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ## Candidates for governors seat votes update 
 
+kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
+
 ## Description
 
 These two lists are going to be populated based on activity in the [Channel](https://github.com/asastats/channel) (our official communication platform), and for valuable efforts in our community channels ([Discord](https://discord.gg/Vjx7w7pAC7), [Reddit](https://www.reddit.com/r/asastats/), and [Twitter](https://twitter.com/asastatscom)). 
