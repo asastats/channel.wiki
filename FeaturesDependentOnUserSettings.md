@@ -169,3 +169,5 @@ By kerrilija in [Discord](https://discord.com/channels/906917846754418770/101498
 > Suggestion - thousand rounding. 
 > 
 > Everything on the left side should be rounded for better visibility, 11.4M in this example. When we expand ASA there should be the exact amount since there is more space for long numbers.
+<img src="https://github.com/asastats/channel/assets/49662536/a9e57562-ed99-4a4a-8713-20e249d48876" width="400">
+
