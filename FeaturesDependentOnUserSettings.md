@@ -158,3 +158,18 @@ By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/90805
 By Grinnmarr in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1123379431801622528):
 
 > I would love the ability to toggle off proxy pools.
+
+
+-----
+
+### Define at least two ways how large amounts in the header should be truncated
+
+By kerrilija in [Discord](https://discord.com/channels/906917846754418770/1014986999578505258/1026571377765007430):
+
+> Suggestion - thousand rounding. 
+> 
+> Everything on the left side should be rounded for better visibility, 11.4M in this example. When we expand ASA there should be the exact amount since there is more space for long numbers.
+
+
+
+
