@@ -141,6 +141,11 @@ By MochaNerd.algo in [Discord](https://discord.com/channels/906917846754418770/9
 > I understand the way Algorand was designed on a protocol level, but for portfolio calculations imo it doesn't make sense to have it separate. One pie chart is all we need imo, all ASAs including $ALGO should add up to 100%. The way it is now forces me to do extra math just to figure out my real portfolio percentages (edited)
 > Maybe if there was a toggle option in settings to include $ALGO in the the same pie chart?
 
+By Mocha in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1148820231259697194):
+> Can we please have the option to include $ALGO in the pie chart with the other ASAs for percentage calculations 
+> I REALLY need it with all the other tokens in the same pie chart
+> I have never encountered this on any other portfolio apps tbh...the native token is always included with the other tokens for portfolio calculations in my experience
+
 -----
 
 ### Show NFD name(s) below address(es) and make them clickable for copying
