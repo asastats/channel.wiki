@@ -8,11 +8,14 @@ Abdul /
   
 ### Algorand community
 
+tntalgomint / 
+
 ## Candidates for governors seat votes update 
 
 kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
 DragMZ / [@dragmz](https://github.com/dragmz) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 
+Urtho /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 
 Urtho /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 
