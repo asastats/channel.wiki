@@ -8,7 +8,7 @@ Abdul /
   
 ### Algorand community
 
-tntalgomint / 
+tntalgomint /  
 
 ## Candidates for governors seat votes update 
 
