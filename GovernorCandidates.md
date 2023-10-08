@@ -9,6 +9,7 @@ Abdul /
 ### Algorand community
 
 tntalgomint /  
+csw_is / [@cswenor](https://github.com/cswenor)  
 
 ## Candidates for governors seat votes update 
 
