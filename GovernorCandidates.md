@@ -19,6 +19,8 @@ DragMZ / [@dragmz](https://github.com/dragmz) / [Open Letter](https://github.com
 
 Urtho /  / [Update 2022-12-24](https://github.com/asastats/dao-discussion/discussions/14)  
 
+DingusMungus /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)(sealab2022)  
+
 
 ## Description
 
