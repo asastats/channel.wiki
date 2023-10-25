@@ -174,3 +174,8 @@ By [django.algo](https://discord.com/channels/906917846754418770/908054304332603
 > What are the chances of asa stats implenting consensus participation statistics?  I realize it may be a bit out of scope. 
 
 > Is the account online for participation, vote count, proposal count, potentially a list showing all account statistics
+
+> If online, display stats like
+
+> Blocks Proposed: 50
+> Blocks Voted:  2000
