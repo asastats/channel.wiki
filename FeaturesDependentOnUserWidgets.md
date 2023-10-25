@@ -163,3 +163,14 @@ By [moloch10](https://github.com/moloch10) in [GitHub](https://github.com/asasta
 > I have my own dashboard where I can group them according to my own definitions.
 
 > Would be great to do the same on Stats so that they can be showcased as desired and not just spread out across numerous "meaningless" collection groupings / accordions.
+
+
+-----
+
+### Account's participation data
+
+By [django.algo](https://discord.com/channels/906917846754418770/908054304332603402/1166731573790519376):
+
+> What are the chances of asa stats implenting consensus participation statistics?  I realize it may be a bit out of scope. 
+
+> Is the account online for participation, vote count, proposal count, potentially a list showing all account statistics
