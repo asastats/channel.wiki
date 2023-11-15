@@ -206,3 +206,10 @@ By Maximus in [Discord](https://discord.com/channels/906917846754418770/90805430
 INTERNAL REQUEST
 
 -----
+
+### Clear cache button
+
+https://github.com/asastats/channel/issues/842#issuecomment-1810008875
+
+
+-----
