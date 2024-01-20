@@ -80,7 +80,7 @@ https://discord.com/channels/906917846754418770/908054304332603402/9634551904077
 
 -----
 
-### ASA's historical price history/candlestick data for charting 
+### ASA's historical price history/candlestick data for charting (API)
 
 https://discord.com/channels/906917846754418770/1019690031918612480/1198232225754382416
 > Hi for the api, are there plans to release historical price data of ASA's? And if so what's the status of this?
