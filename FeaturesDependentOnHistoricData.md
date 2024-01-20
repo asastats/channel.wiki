@@ -78,3 +78,10 @@ https://discord.com/channels/906917846754418770/908054304332603402/9634551904077
 
 > This could save time for a user when his total balance suddenly changes significantly, and you have to manually find which ASA was the cause. 
 
+-----
+
+### ASA's historical price history/candlestick data for charting 
+
+https://discord.com/channels/906917846754418770/1019690031918612480/1198232225754382416
+> Hi for the api, are there plans to release historical price data of ASA's? And if so what's the status of this?
+> Hi, yes I was thinking of price history / candlestick data for charting and tax purposes. There is quite a void in algorand around this info. Vestige is the only other place that comes close but is pretty limited for non-business customers :/.
