@@ -78,6 +78,9 @@ https://discord.com/channels/906917846754418770/908054304332603402/9634551904077
 
 > This could save time for a user when his total balance suddenly changes significantly, and you have to manually find which ASA was the cause. 
 
+https://discord.com/channels/906917846754418770/910524302531649566/1199705892308922378
+> Hi, im not sure if anyone has suggested this widget idea but was wondering if there could be a widget that shows warning or indicator for each asa if there is a major liquidity event or massive token purchase or sell off. Something like algoscout does but integrated
+
 -----
 
 ### ASA's historical price candlestick data for charting (API)
