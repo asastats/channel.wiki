@@ -188,17 +188,6 @@ By kerrilija in Discord DM
 > Source for USD price should be a user settings, whether it is retrieved from an oracle, from ecosystem's USDC price, etc.
 
 
-
------
-
-### Add a link to blockchain explorer page of user address
-
-By Maximus in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1152649878778937525):
-
-> One feature I would find helpful. I like to look at the explorer for my wallet to see the most recent transactions. I'd like a link probably be good to have it right at the top just below the number address or turn the number address into a link to https://algoexplorer.io/ but for your address
-
-> A link in header could be added only for a single address page as for the bundle we use the header links to get to the address page. 
-
 -----
 
 ### Choose whether address should be a link to Allo.info page or not
