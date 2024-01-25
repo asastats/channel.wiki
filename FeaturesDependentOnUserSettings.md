@@ -2,7 +2,7 @@ The following user feature requests depend on the implementation of the user set
 
 -----
 
-### Preferred block explorer (AlgoExplorer, AlgoScan, AlgoNode, )
+### Preferred block explorer (Allo, AlgoNode, dappflow.org, ...)
 
 INTERNAL REQUEST
 
