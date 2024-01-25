@@ -201,7 +201,7 @@ By Maximus in [Discord](https://discord.com/channels/906917846754418770/90805430
 
 -----
 
-### Choose whether address should be a link to AlgoExplorer page or not
+### Choose whether address should be a link to Allo.info page or not
 
 INTERNAL REQUEST
 
