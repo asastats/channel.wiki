@@ -180,3 +180,12 @@ By [django.algo](https://discord.com/channels/906917846754418770/908054304332603
 > Blocks Proposed: 50
 > Blocks Voted:  2000
 
+
+-----
+
+### Account's participation data
+
+By [DingusMungus](https://discord.com/channels/906917846754418770/908054304332603402/1199869638146797642):
+
+> Can the site alert ASA Stats govs of required actions in the app itself? That way folks who are not in discord very often can see alerts.
+> so far it has only been the staking move, but gov seat voting, subscriptions, widget approval, and other tier related updates will be a thing in the near future. 
