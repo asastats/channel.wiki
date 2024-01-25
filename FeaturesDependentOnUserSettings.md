@@ -202,3 +202,7 @@ https://github.com/asastats/channel/issues/842#issuecomment-1810008875
 
 
 -----
+
+### Links to Pera Explorer
+
+https://discord.com/channels/906917846754418770/1009792719897505912/1200037559821140008
