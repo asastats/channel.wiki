@@ -205,5 +205,5 @@ https://github.com/asastats/channel/issues/842#issuecomment-1810008875
 
 ### Links to Pera Explorer
 
-https://twitter.com/iboalgo/status/1750431976505450912?t=v-s3RXvklGOWuVQTVZDeDA&s=19
+By @iboalgo on [Twitter](https://twitter.com/iboalgo/status/1750431976505450912?t=v-s3RXvklGOWuVQTVZDeDA&s=19) 
 > Hi @asastatscom could you integrate an optional link to use the @PeraAlgoWallet explorer directly on the portfolio?
