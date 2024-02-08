@@ -190,3 +190,14 @@ By [DingusMungus](https://discord.com/channels/906917846754418770/90805430433260
 > Can the site alert ASA Stats govs of required actions in the app itself? That way folks who are not in discord very often can see alerts.
 > so far it has only been the staking move, but gov seat voting, subscriptions, widget approval, and other tier related updates will be a thing in the near future. 
 
+-----
+
+### Create a bundle from ...
+
+#### ... pool's top contributors
+
+By SCN9A in [Discord](https://discord.com/channels/906917846754418770/910524302531649566/1205205449813659719):
+
+> If a user adds a pool address to the user-bundle functionality, say ASA Stats staking pool; is it correct to assume ASA Stats would bring the list of addresses in the pool, the number of addresses retrieved is limited to the maximum number of addresses per tier level. Hence a sort of ranking is there, presenting top 8 - 18 addresses in such pool by their total allocation? 
+
+-----
