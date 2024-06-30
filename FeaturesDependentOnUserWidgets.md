@@ -201,3 +201,10 @@ By SCN9A in [Discord](https://discord.com/channels/906917846754418770/9105243025
 > If a user adds a pool address to the user-bundle functionality, say ASA Stats staking pool; is it correct to assume ASA Stats would bring the list of addresses in the pool, the number of addresses retrieved is limited to the maximum number of addresses per tier level. Hence a sort of ranking is there, presenting top 8 - 18 addresses in such pool by their total allocation? 
 
 -----
+
+### Ecosystem's projects directory
+
+By dankster1 in [Discord](https://discord.com/channels/906917846754418770/1257044414593761331/1257065151803429015)
+
+> From prior discussion: A widget idea:  similar 
+to  https://algorand.co/ecosystem/directory     - where asa stats users could view / access and sort every project without having to actually own the asset in their wallet with access to project info and tokenomics . Also, with the ability to sort and categorize projects based on project type as well as by  market cap, etc... (edited)
