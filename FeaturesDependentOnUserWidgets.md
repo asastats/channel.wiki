@@ -208,3 +208,11 @@ By dankster1 in [Discord](https://discord.com/channels/906917846754418770/125704
 
 > From prior discussion: A widget idea:  similar 
 to  https://algorand.co/ecosystem/directory     - where asa stats users could view / access and sort every project without having to actually own the asset in their wallet with access to project info and tokenomics . Also, with the ability to sort and categorize projects based on project type as well as by  market cap, etc... (edited)
+
+-----
+
+### Verified by ASA Stats users
+
+By Algoworm in Discord DM
+
+A user widget where ASA Stats users can place their reviews/opinions about some assets and/or projects. As emphasized by Algoworm, Pera verification is counterproductive as 90% of those verified projects are rug pulls.
