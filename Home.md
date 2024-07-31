@@ -33,6 +33,7 @@ Welcome ASA Stats Wiki
 - Learn [how to use ASA Stats Channel](https://github.com/asastats/channel/wiki/How-to-use-ASA-Stats-Channel)  
 
 # ASA (Algorand Standard Assets)
+# Glossary 
 
 **ASA:**
 Stands for Algorand Standard Assets. ASAs are on-chain assets that benefit from the same security, compatibility, speed, and ease of use as the Algo. ASAs can represent stablecoins, loyalty points, system credits, in-game points, and more.
