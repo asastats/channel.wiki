@@ -32,3 +32,5 @@ Welcome ASA Stats Wiki
 
 - Learn [how to use ASA Stats Channel](https://github.com/asastats/channel/wiki/How-to-use-ASA-Stats-Channel)  
 
+[Wiki2](https://github.com/asastats/channel/wiki/Wiki2)
+
