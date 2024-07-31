@@ -157,4 +157,7 @@ A Centralized Exchange is a type of cryptocurrency exchange that is operated by 
 In the context of blockchain, a bridge refers to a technology that allows the transfer of assets or data between two different blockchain networks. This helps enhance interoperability between different blockchain ecosystems.
 
 **Stablecoin:**
-A Stablecoin is a type of cryptocurrency designed to have a stable value by being pegged to a reserve asset like a fiat currency (e.g., USD
+A Stablecoin is a type of cryptocurrency designed to have a stable value by being pegged to a reserve asset like a fiat currency (e.g., USD)
+
+## Wiki1 
+[Wiki1](https://github.com/asastats/channel/wiki)
