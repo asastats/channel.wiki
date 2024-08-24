@@ -13,6 +13,11 @@ Grinnmarr /
 tntalgomint /  
 csw_is / [@cswenor](https://github.com/cswenor)  
 
+## Candidates for ASA Stats community titles change
+
+First Community Manager dankster1 
+First Investor Unohim
+
 ## Candidates for governors seat votes update 
 
 kerrilija / [@kerrilija](https://github.com/kerrilija) / [Update 2022-06-20](https://github.com/asastats/dao-discussion/discussions/12)  
