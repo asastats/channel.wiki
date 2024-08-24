@@ -15,7 +15,7 @@ csw_is / [@cswenor](https://github.com/cswenor)
 
 ## Candidates for ASA Stats community titles change
 
-First Community Manager dankster1 
+First Community Manager dankster1   
 First Investor Unohim
 
 ## Candidates for governors seat votes update 
