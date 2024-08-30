@@ -16,6 +16,6 @@ The following pages list users' requested features which depend on some other fu
 
 [NFT prices engine](FeaturesDependentOnNFTPricesEngine)
 
-
+[API extensions](FeaturesDependentOnAPI)
 
  
