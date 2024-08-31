@@ -34,7 +34,7 @@ Welcome ASA Stats Wiki
 
 
 ## [Glossary](https://github.com/asastats/channel/wiki/Glossary)
-[- The ASA Stats Glossary provides definitions and explanations of key terms related to the ASA Stats project and its functionalities. ](https://github.com/asastats/channel/wiki/Glossary)
+* [The ASA Stats Glossary provides definitions and explanations of key terms related to the ASA Stats project and its functionalities. ](https://github.com/asastats/channel/wiki/Glossary)
 
 
 
