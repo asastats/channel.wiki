@@ -33,7 +33,7 @@ Welcome ASA Stats Wiki
 - Learn [how to use ASA Stats Channel](https://github.com/asastats/channel/wiki/How-to-use-ASA-Stats-Channel)  
 
 
-## [Glossary](https://github.com/asastats/channel/wiki/Glossary)
+## Glossary
 * [The ASA Stats Glossary provides definitions and explanations of key terms related to the ASA Stats project and its functionalities. ](https://github.com/asastats/channel/wiki/Glossary)
 
 
