@@ -25,3 +25,11 @@ By DragMZ in [Discord](https://discord.com/channels/906917846754418770/101969003
 > Actually, the Maximum Value Engine could be a separate endpoint for such purposes. I may be okay with 1-minute delay / cache for portfolio but would like to query the MVE near to real time. Just thinking (this extra endpoint is a very low priority for me at this point).
 
 
+
+-----
+
+### Filtered DEX providers in API for Maximum Value Engine
+
+By DragMZ in [Discord](https://discord.com/channels/906917846754418770/1019690031918612480/1026399887065108540):
+
+> Is there a way to ask the Maximum Value Engine to use specified markets only? (e.g. markets: ["tinyman", "pact"]) Why? Just because I can't be up to date with all the available markets in the terminal app but still would like to trade on those I've got supported already.
