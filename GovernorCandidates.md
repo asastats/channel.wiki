@@ -11,7 +11,6 @@ Grinnmarr /
 ### Algorand community
 
 tntalgomint /  
-csw_is / [@cswenor](https://github.com/cswenor)  
 
 ## Candidates for ASA Stats community titles change
 
