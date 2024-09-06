@@ -21,6 +21,7 @@ Welcome ASA Stats Wiki
 - [QA testing](https://github.com/asastats/channel/wiki/FeaturesDependentOnQAtesting)  
 - [Advanced bundles](https://github.com/asastats/channel/wiki/FeaturesDependentOnAdvanceBundles)
 - [NFT prices engine](FeaturesDependentOnNFTPricesEngine)
+- [API extensions](https://github.com/asastats/channel/wiki/FeaturesDependentOnAPI)
 
 
 ## Community rewards
