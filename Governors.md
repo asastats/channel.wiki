@@ -62,7 +62,9 @@ sensorium / [@Sensoriumx](https://github.com/Sensoriumx) / [Update 2023-03-31](h
  / [@Algoworm](https://github.com/Algoworm) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 UltimateSideQuest /  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discussions/17)  
 robbie / [@fifthrace](https://github.com/fifthrace)  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discussions/17)  
-
+dankster1 / [@DanksterASAStats](https://github.com/DanksterASAStats) / [Update 2024-09-06](https://github.com/asastats/dao-discussion/discussions/18)  
+StangoAlgo /  / [Update 2024-09-06](https://github.com/asastats/dao-discussion/discussions/18)  
+Grinnmarr / [@Grinnmarr](https://github.com/Grinnmarr) / [Update 2024-09-06](https://github.com/asastats/dao-discussion/discussions/18)  
 
 For the following members their governor seat votes have not yet been allocated:
 
@@ -89,6 +91,8 @@ Choppa /  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discu
 
 
 For the following members their governor seat votes have not yet been allocated:
+
+tntalgomint /  / [Update 2024-09-06](https://github.com/asastats/dao-discussion/discussions/18)  
 
 Mrs. Scholtz / - / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
 barnji / [@barnjamin](https://github.com/barnjamin) / [Open Letter](https://github.com/asastats/dao-discussion/discussions/1)  
