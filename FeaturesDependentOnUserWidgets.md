@@ -216,3 +216,9 @@ to  https://algorand.co/ecosystem/directory     - where asa stats users could vi
 By Algoworm in Discord DM
 
 A user widget where ASA Stats users can place their reviews/opinions about some assets and/or projects. As emphasized by Algoworm, Pera verification is counterproductive as 90% of those verified projects are rug pulls.
+
+### Project Accounts on ASA Stats
+
+By Primus in Discord (https://discordapp.com/channels/906917846754418770/908054304332603402/1294276455186042992)
+
+A feature for Algorand Projects and other Crypto DApps to create official accounts on ASA Stats. Verified users with NFDs and portfolios that meet defined value thresholds can follow and message official project accounts and other users. Projects will also be able to target high-value users more accurately. Projects can also reward users for their attention in marketing campaigns.
