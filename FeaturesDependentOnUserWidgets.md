@@ -217,8 +217,25 @@ By Algoworm in Discord DM
 
 A user widget where ASA Stats users can place their reviews/opinions about some assets and/or projects. As emphasized by Algoworm, Pera verification is counterproductive as 90% of those verified projects are rug pulls.
 
+-----
+
 ### Project Accounts on ASA Stats
 
 By Primus in Discord (https://discordapp.com/channels/906917846754418770/908054304332603402/1294276455186042992)
 
 A feature for Algorand Projects and other Crypto DApps to create official accounts on ASA Stats. Verified users with NFDs and portfolios that meet defined value thresholds can follow and message official project accounts and other users. Projects will also be able to target high-value users more accurately. Projects can also reward users for their attention in marketing campaigns.
+
+-----
+
+### Transaction history for an asset
+
+By Tishka in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1295642602619670634):
+
+> Its transaction history for an asset, looking at all interactions for that asset. So not single wallet or user related but looking at a much global scale.
+> 
+> Like allo.info's asset transactions history https://allo.info/asset/393537671/txns?sorting=ROUND_ASC ? What data they miss to show that we can add?  
+> So i need to be able to export that as a csv file  
+> Oh, I see! I believe Urtho and guys are working on something like that...   
+> For any given time stamps. So i can select the time period to see what has happened. And then do some metrics  
+> Seems like such a simple feature to have on the explorer  
+> Bear in mind that allo.info is a relatively new project that started iirc totally unexpected and in a rush less than a year ago.   Nevertheless, I'm adding your request to our dependable on user widgets section and if allo implements it meanwhile then we'd just add a note that the feature is with the lowest priority.  
