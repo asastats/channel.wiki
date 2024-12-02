@@ -65,6 +65,13 @@ An introduction configuration for all the subscription tiers is shown in the tab
 | Total cost for year           | 30,000 | 220,992.926164     | 463,196.601125     | 6,763,932.022500     |
 | Governance seat votes         | -      | **64,721.359550**  | **161,803.398875** | **3,236,067.977500** |
 
+UPDATE 12/2024 for the Governance staking:
+
+|                               | Asastatser         | Professional       | Cluster              |
+| :---                          | :---:              | :---:              | :---:                |
+| Total supply for year         | 500,000            | 5,000,000          | 50,000,000           |
+| Governance seat votes         | **16,180.339888**  | **161,803.398875** | **3,236,067.977500** |
+
 Every subscription tier brings some guaranteed amount of supplied tokens to be refunded back. A methodology for that is yet to be defined, but it is expected that all the yearly supplied amounts will be staked by the ASA Stats on staking platforms that offer ASASTATS-ASASTATS or similar programs.
 
 ---
