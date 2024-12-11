@@ -8,6 +8,8 @@ orad.algo /  / [Governance staking](https://github.com/asastats/channel/discussi
   
 ### Algorand community
 
+aorumbayev.algo / /
+
 ## Candidates for governors seat votes update 
 
 ## Description
