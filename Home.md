@@ -22,7 +22,7 @@ Welcome ASA Stats Wiki
 - [Advanced bundles](https://github.com/asastats/channel/wiki/FeaturesDependentOnAdvanceBundles)
 - [NFT prices engine](FeaturesDependentOnNFTPricesEngine)
 - [API extensions](https://github.com/asastats/channel/wiki/FeaturesDependentOnAPI)
-
+- [Miscellaneous](https://github.com/asastats/channel/wiki/Miscellaneous)
 
 ## Community rewards
 
