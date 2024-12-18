@@ -142,13 +142,15 @@ The subscribers are able to use the following functionalities on top of the Intr
 
 The subscribers are able to use the following functionalities on top of the Asastatser tier set of the ASA Stats functionalities:
 
-- up to ten user bundles consisting of up to fifteen addresses
+- up to ten user bundles consisting of up to ten addresses
 
-- up to five user bundles consisting of up to twenty addresses
+- up to five user bundles consisting of up to fifteen addresses
 
-- up to three user bundles consisting of up to a hundred addresses
+- up to three user bundles consisting of up to thirty-five addresses (*)
 
 - user bundles naming and saving accessible by everybody
+
+* - edited to fit the ASA Stats [subscription model](https://www.asastats.com/subscriptions/#)
 
   Subscribers are able to define a name for each of their bundles that is unique and accessible to every ASA Stats user. If a user defines a name for a bundle for example "nfts", then the bundle will be accessible under `https://www.asastats.com/nfts`. This functionality implies that the name has not been taken by some other subscriber of this or a higher tier. Also, a registered NFD/ANS name is prioritized over the user's bundle name.
 
@@ -193,17 +195,19 @@ The subscribers are able to use the following functionalities on top of the Asas
 
 The subscribers are able to use the following functionalities on top of the Professional tier set of the ASA Stats functionalities:
 
-- up to twenty user bundles consisting of up to twenty addresses
+- up to twenty user bundles consisting of up to ten addresses (*)
 
-- up to ten user bundles consisting of up to fifty addresses
+- up to ten user bundles consisting of up to fifteen addresses (*)
 
-- up to five user bundles consisting of up to a hundred addresses
+- up to five user bundles consisting of up to thirty-five addresses (*)
 
-- up to three user bundles consisting of up to a thousand addresses
+- up to three user bundles consisting of up to a hundred addresses (*)
 
 - possibility to select all the available user widgets
 
 - possibility to order the development of a user widget
+
+* - edited to fit the ASA Stats [subscription model](https://www.asastats.com/subscriptions/#)
 
   Upon a subscriber's request, ASA Stats is obligated to develop or sponsor the development of a user widget that brings functionality not available in the existing set of user widgets.
 
