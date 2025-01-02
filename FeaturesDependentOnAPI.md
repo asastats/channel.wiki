@@ -26,9 +26,11 @@ By DragMZ in [Discord](https://discord.com/channels/906917846754418770/101969003
 
 -----
 
-### Brainstorm, discuss and research API response for LP providers participation in govenances
+### Research and implement websockets API connection 
 
-By @hannalwilson in [Discord](https://discord.com/channels/906917846754418770/1019690031918612480/1027322837645672468)
+By leaf 🍃 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1324114283709202492)
 
-[Related discussion](https://github.com/asastats/channel/discussions/230#discussioncomment-3816002)
-
+> is there a websocket api for asastat? dont see this ticket on github
+> saw it was on a govx grant but havent heard any updates since
+> i guess the refresh json token in v2 would be fine.
+> what other benefits can we have from websocket api?
