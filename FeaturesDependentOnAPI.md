@@ -37,7 +37,7 @@ By leaf 🍃 in [Discord](https://discord.com/channels/906917846754418770/908054
 
 -----
 
-### Add additional layer of filtering (or just total filetring)
+### Add an additional layer of filtering (or just filtering of the total object)
 
 By dragmz in [Discord](https://discord.com/channels/906917846754418770/1019690031918612480/1324480194962001990):
 > I don't think there's any v2 endpoint that would let me query for just the total ALGO value of an account (and skip any other details), is that right?
