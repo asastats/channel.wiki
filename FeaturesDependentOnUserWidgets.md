@@ -239,3 +239,16 @@ By Tishka in [Discord](https://discord.com/channels/906917846754418770/908054304
 > For any given time stamps. So i can select the time period to see what has happened. And then do some metrics  
 > Seems like such a simple feature to have on the explorer  
 > Bear in mind that allo.info is a relatively new project that started iirc totally unexpected and in a rush less than a year ago.   Nevertheless, I'm adding your request to our dependable on user widgets section and if allo implements it meanwhile then we'd just add a note that the feature is with the lowest priority.  
+
+-----
+
+### Manipulate the page rendering from pie chart
+
+By stut in Discord (https://discord.com/channels/906917846754418770/908054304332603402/1324826194813911061)
+
+> Just noticed that I can click separate components of the key to remove them from the pie chart. Is it possible to add the total sum of the custom pie chart here? either total %,algo, or USD value of the selection?
+
+ipaleka:
+> Tbh, that is one of the features that had been requested (or planned, dunno) from day one, but it simply hasn't taken place so far.
+> I mean, there are so many ways we can use the pie chart to group data that the outcome was to not have any. 😆
+> In this phase, I think the logical approach would be to wait for user widgets system and then implement all of the variants in it.
