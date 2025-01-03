@@ -244,7 +244,7 @@ By Tishka in [Discord](https://discord.com/channels/906917846754418770/908054304
 
 ### Manipulate the page rendering from pie chart
 
-By stut in Discord (https://discord.com/channels/906917846754418770/908054304332603402/1324826194813911061)
+By stut in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1324826194813911061)
 
 > Just noticed that I can click separate components of the key to remove them from the pie chart. Is it possible to add the total sum of the custom pie chart here? either total %,algo, or USD value of the selection?
 
