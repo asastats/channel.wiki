@@ -2,13 +2,6 @@ The following user feature requests depend on the development and deployment of 
 
 -----
 
-### Edit bundle's addresses
-
-https://discord.com/channels/906917846754418770/908054304332603402/958083923735363614
-> I keep a bookmark of a hash key that shows multiple wallets at once.  I want to add a new wallet to my view but there's no easy way. It would be helpful to be able to edit the list of wallets.
-
------
-
 ### Wallets chart in bundle
 
 https://discord.com/channels/906917846754418770/908054304332603402/916462906873364540
