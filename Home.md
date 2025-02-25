@@ -20,7 +20,6 @@ Welcome ASA Stats Wiki
 - [Historic data](https://github.com/asastats/channel/wiki/FeaturesDependentOnHistoricData)  
 - [QA testing](https://github.com/asastats/channel/wiki/FeaturesDependentOnQAtesting)  
 - [Advanced bundles](https://github.com/asastats/channel/wiki/FeaturesDependentOnAdvanceBundles)
-- [NFT prices engine](FeaturesDependentOnNFTPricesEngine)
 - [API extensions](https://github.com/asastats/channel/wiki/FeaturesDependentOnAPI)
 - [Miscellaneous](https://github.com/asastats/channel/wiki/Miscellaneous)
 
