@@ -129,23 +129,6 @@ By DingusMungus in [Discord](https://discord.com/channels/906917846754418770/908
 
 > I had asked before, but worth trying again. I constantly use your app open vestige, just to see the circulating supply for each asa. Any chance you guys can add circulating supply as a number or percentage to the section below?
 
-
------
-
-### Add ALGO to ASA chart
-
-By MochaNerd.algo in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1066707870038622260):
-
-> Good morning, I still can't get it over that fact that ALGO is separated from all other ASAs in portfolio calculations 
-> It's very counter-intuitive in my opinion
-> I understand the way Algorand was designed on a protocol level, but for portfolio calculations imo it doesn't make sense to have it separate. One pie chart is all we need imo, all ASAs including $ALGO should add up to 100%. The way it is now forces me to do extra math just to figure out my real portfolio percentages (edited)
-> Maybe if there was a toggle option in settings to include $ALGO in the the same pie chart?
-
-By Mocha in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1148820231259697194):
-> Can we please have the option to include $ALGO in the pie chart with the other ASAs for percentage calculations 
-> I REALLY need it with all the other tokens in the same pie chart
-> I have never encountered this on any other portfolio apps tbh...the native token is always included with the other tokens for portfolio calculations in my experience
-
 -----
 
 ### Show NFD name(s) below address(es) and make them clickable for copying
@@ -153,8 +136,6 @@ By Mocha in [Discord](https://discord.com/channels/906917846754418770/9080543043
 By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1070542981536415785):
 
 > Can you please add NFD name(s) under the wallet address and make them all click to copy?
-
-
 
 -----
 
