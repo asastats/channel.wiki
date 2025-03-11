@@ -19,25 +19,3 @@ By leaf 🍃 in [Discord](https://discord.com/channels/906917846754418770/908054
 > i guess the refresh json token in v2 would be fine.
 > what other benefits can we have from websocket API?
 
------
-
-### Add an additional layer of filtering (or just filtering of the total object)
-
-By dragmz in [Discord](https://discord.com/channels/906917846754418770/1019690031918612480/1324480194962001990):
-> I don't think there's any v2 endpoint that would let me query for just the total ALGO value of an account (and skip any other details), is that right?
-
-> I guess this one is still too much https://www.asastats.com/api/v2/addr/?headers=true&limit=1?
-> Is 
-> "total": {
->     "algo": "126.627136",
->     "asa": "240.533727",
->     "nft": "340.800000",
->     "total": "707.960863",
->     "totalusdc": "278.319400",
->     "priceusdc": "2.543699",
->     "pricealgo": "0.393128",
->     "noteval": 2
->   }
->  as a response ok or you rather want to have just `{"total": {"algo": "126.627136"}}`? 
-
-
