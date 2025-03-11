@@ -44,23 +44,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9950386551251
 https://discord.com/channels/906917846754418770/908054304332603402/997867711990354032
 > We'll decide about the exact implementation during the development, but as it seems now, a common widget for all providers sounds like the best fit. A user will probably be able to select one or multiple providers, set that `X` value, and then on the address page those top X will be shown - either in the related asset's section or on top/bottom, or maybe only if user participates in the pool/farm (like a distribution section).
 
-
------
-
-### A chart presenting participation in LP
-
-https://discord.com/channels/906917846754418770/915342738201931836/999408752765718659
-> A new pie chart that shows LP, and where it's staked.
-> At a glance I can see which LP has most Algo tied up.  Clicking slice or hover show which platforms it's on and if in a farm.
-
-
------
-
-### Total amount kept in the wallet vs the total amount that is locked in a contract
-
-https://discord.com/channels/906917846754418770/915342738201931836/1014378173443604550
-> Feature suggestion: a quick summary that shows the total amount (algo or USD) kept in the wallet vs the total amount that is locked in a contract (staking/LP/farming)
-
 -----
 
 ### List of opt-ins in various dapps
