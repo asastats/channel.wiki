@@ -10,19 +10,5 @@ https://discord.com/channels/906917846754418770/908054304332603402/9164629068733
 https://discord.com/channels/906917846754418770/908054304332603402/916465423036334092
 > I guess then we'd have 4x1, 2x2, and 1x4 rows of charts based on screen size. 
 
------
-
-### Chose/switch between multiple wallets
-
-https://discord.com/channels/906917846754418770/908054304332603402/923266325202206840
-> I more or less was asking to have a visual block of wallet currently being used separated with wallet info in block.  And blocks with no wallet info if none added.  So on mobile I can easily see which wallets are in already and remove or add more easily.  Maybe a update button once you add a new wallet
-> 
-> 1. d2638&-($-9...
-> 2. 23pavhskbhsb...
-> 3.  
-> 4.  
-> Etc.  
-> 
->   Wen moon
 
 
