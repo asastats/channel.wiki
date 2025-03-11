@@ -204,7 +204,7 @@ A user widget where ASA Stats users can place their reviews/opinions about some 
 
 ### Project Accounts on ASA Stats
 
-By Primus in Discord (https://discordapp.com/channels/906917846754418770/908054304332603402/1294276455186042992)
+By Primus in [Discord](https://discordapp.com/channels/906917846754418770/908054304332603402/1294276455186042992):
 
 A feature for Algorand Projects and other Crypto DApps to create official accounts on ASA Stats. Verified users with NFDs and portfolios that meet defined value thresholds can follow and message official project accounts and other users. Projects will also be able to target high-value users more accurately. Projects can also reward users for their attention in marketing campaigns.
 
