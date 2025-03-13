@@ -59,13 +59,6 @@ https://www.reddit.com/r/asastats/comments/th0fp1/comment/i15o8kv/?utm_source=sh
 
 https://discord.com/channels/906917846754418770/915342738201931836/954403523884359680
 > Personal preference but on mobile vertical I would like asa's and nft broken up with pie charts in the middle.
- 
------
-
-### USD on hover
-
-https://discord.com/channels/906917846754418770/908054304332603402/912101526581940334
-> Could you allow users to see USD value of individual assets in the table at the bottom of a person's address by hovering over? I can hover over the total algo value at the top and get USD value, but not at table below. I do see the button to switch between Algo <-> USD but would be nice to also have the hover
 
 -----
 
