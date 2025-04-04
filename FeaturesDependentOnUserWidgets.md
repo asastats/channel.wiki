@@ -222,3 +222,11 @@ By Tishka in [Discord](https://discord.com/channels/906917846754418770/908054304
 > For any given time stamps. So i can select the time period to see what has happened. And then do some metrics  
 > Seems like such a simple feature to have on the explorer  
 > Bear in mind that allo.info is a relatively new project that started iirc totally unexpected and in a rush less than a year ago.   Nevertheless, I'm adding your request to our dependable on user widgets section and if allo implements it meanwhile then we'd just add a note that the feature is with the lowest priority.  
+
+-----
+
+### Pie chart that displays bundle's wallet values
+
+By motuwagon in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1357469130676244600):
+
+> Can there be another pie chart that displays wallets value.  If I load 5 wallets, a 5 slice chart would show  percent value  of each wallet in Algo.
