@@ -4,11 +4,9 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ### ASA Stats community
 
-orad.algo /  / [Governance staking](https://github.com/asastats/channel/discussions/1128)
   
 ### Algorand community
 
-aorumbayev.algo / /
 
 ## Candidates for governors seat votes update 
 
