@@ -1,1 +1,0 @@
-Propose a user widget that would be able to track historical data from users portfolio.  1hr, 24hr, 7d, 30d, 90d, 1yr, all?  This could be one wallet or a user bundle.
