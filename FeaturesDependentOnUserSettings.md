@@ -2,12 +2,6 @@ The following user feature requests depend on the implementation of the user set
 
 -----
 
-### Preferred block explorer (Allo, AlgoNode, dappflow.org, Pera Explorer...)
-
-INTERNAL REQUEST
-
------
-
 ### Show values in a currency user selects
 
 https://discord.com/channels/906917846754418770/908054304332603402/908719114577674261
