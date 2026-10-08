@@ -63,12 +63,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9175185274837
 
 -----
 
-### ASA sorting options (Values, absolute values)
-https://github.com/asastats/channel/discussions/66#discussion-4063820
-> Absolute value highlights the largest amount regardless of (owned/borrowed) which is as important as sorting values. How feasible it is to provide these two options as a feature?
-
------
-
 ### Preferred price per unit algorithm
 https://github.com/asastats/channel/discussions/140#discussioncomment-2980523
 > > > For me using the price from a pool that has got the biggest ASA-Algo liquidity sounds like the most logical approach.  
@@ -139,8 +133,6 @@ By kerrilija in [Discord](https://discord.com/channels/906917846754418770/101498
 <img src="https://github.com/asastats/channel/assets/49662536/a9e57562-ed99-4a4a-8713-20e249d48876" width="400">
 
 
-
-
 -----
 
 ### Add different sources for USD price based on user's preferences
@@ -161,11 +153,3 @@ INTERNAL REQUEST
 ### Clear cache button
 
 https://github.com/asastats/channel/issues/842#issuecomment-1810008875
-
-
------
-
-### Links to Pera Explorer
-
-By @iboalgo on [Twitter](https://twitter.com/iboalgo/status/1750431976505450912?t=v-s3RXvklGOWuVQTVZDeDA&s=19) 
-> Hi @asastatscom could you integrate an optional link to use the @PeraAlgoWallet explorer directly on the portfolio?
