@@ -32,13 +32,6 @@ https://discord.com/channels/906917846754418770/915342738201931836/9367138867810
 
 ----
 
-### Make toggle always on top while scrolling down
-
-https://discord.com/channels/906917846754418770/915342738201931836/936714402168721448
-> would be nice for this area to "always be on top" so that when we scroll down, it stays at the top so we can toggle [and hopefully see the price ... 😅
-
------
-
 ### First accordion initially opened
 
 https://discord.com/channels/906917846754418770/910524302531649566/942164235952218112
