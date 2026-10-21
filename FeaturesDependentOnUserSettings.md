@@ -2,15 +2,6 @@ The following user feature requests depend on the implementation of the user set
 
 -----
 
-### Show values in a currency user selects
-
-https://discord.com/channels/906917846754418770/908054304332603402/908719114577674261
-https://discord.com/channels/906917846754418770/908054304332603402/909933930835243008
-
-Requires user settings page and off-chain provider for API.
-
------
-
 ### Hide ASA user selects
 
 https://discord.com/channels/906917846754418770/908054304332603402/929620702661869601
