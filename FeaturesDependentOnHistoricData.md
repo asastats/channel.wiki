@@ -2,19 +2,6 @@ The following user feature requests depend on the implementation of the ASA Stat
 
 -----
 
-### Track gains and losses on ASA
-
-https://www.reddit.com/r/asastats/comments/qpmlbd/comment/hpvzwr0/?utm_source=share&utm_medium=web2x&context=3
-
-> A break out for each amount that was committed to each ASA at the time of the current Algo price or whatever ASA was used. I hope that makes sense?
-
-> In other words, trying to track the amount of Algos used at the time and see what my gains or lossed are.
-
-https://discord.com/channels/906917846754418770/915342738201931836/924389358587506698
-> Would it be possible to extrapolate an average cost basis for a users various ASA's?
-
------
-
 ### US tax support
 
 https://www.reddit.com/r/asastats/comments/qpmlbd/comment/hq5894v/?utm_source=share&utm_medium=web2x&context=3
