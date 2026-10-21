@@ -31,14 +31,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9365015296015
 
 -----
 
-### Transaction ledger functionality/individual positions
-
-Grinnmarr#3803
-https://discord.com/channels/906917846754418770/914540797054025788/957374508975681556
-> Do you by any chance have any plans to implement some sort of transaction ledger functionality so that we can track our individual positions over time?  Even a basic cost basis calculation would be a huge improvement.  No one is providing this service (at least not accurately or well designed) and it would be of great use to many independent operators in the greater Algorand Ecosystem.  I would pay monthly for that.
-
------
-
 ### Emphasize in red/green color significant price change between refreshes
 
 https://discord.com/channels/906917846754418770/908054304332603402/963455190407708712
@@ -48,11 +40,3 @@ https://discord.com/channels/906917846754418770/908054304332603402/9634551904077
 
 https://discord.com/channels/906917846754418770/910524302531649566/1199705892308922378
 > Hi, im not sure if anyone has suggested this widget idea but was wondering if there could be a widget that shows warning or indicator for each asa if there is a major liquidity event or massive token purchase or sell off. Something like algoscout does but integrated
-
------
-
-### ASA's historical price candlestick data for charting (API)
-
-https://discord.com/channels/906917846754418770/1019690031918612480/1198232225754382416
-> Hi for the api, are there plans to release historical price data of ASA's? And if so what's the status of this?
-> Hi, yes I was thinking of price history / candlestick data for charting and tax purposes. There is quite a void in algorand around this info. Vestige is the only other place that comes close but is pretty limited for non-business customers :/.
