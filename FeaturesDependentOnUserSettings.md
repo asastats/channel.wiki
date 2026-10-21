@@ -33,13 +33,6 @@ https://discord.com/channels/906917846754418770/909644144635416626/9365978364836
 
 -----
 
-### NFTs placed below ASAs
-
-https://www.reddit.com/r/asastats/comments/th0fp1/comment/i15o8kv/?utm_source=share&utm_medium=web2x&context=3
-> Really prefer NFTs BELOW my ASAs.
-
------
-
 ### Charts placed between NFTs and ASAs on mobile
 
 https://discord.com/channels/906917846754418770/915342738201931836/954403523884359680
