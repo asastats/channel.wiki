@@ -2,25 +2,6 @@ The following user feature requests depend on the implementation of the ASA Stat
 
 -----
 
-### US tax support
-
-https://www.reddit.com/r/asastats/comments/qpmlbd/comment/hq5894v/?utm_source=share&utm_medium=web2x&context=3
->It would be really interesting if the project offered US tax support, as in: algos bought the 1st of June were worth X, now they are worth Y. Or: last month you bought 50 yieldly with 2 algos with were worth X, now those 2 algos are worth Y.
-
->All in all, something that would allow to track investments in USD in one single space over time.
-
-https://discord.com/channels/906917846754418770/908054304332603402/928290577282400296
-https://discord.com/channels/906917846754418770/908054304332603402/928267939877097603
-
->ASA Stats pulling a line item for every transaction into a CSV report
-
-> suggested as in implemented feature on the website (future) 
-
-https://discord.com/channels/906917846754418770/910524302531649566/1089577303048200233
-> Hey! Specifically, I’m trying to gather all of the smart contract addresses where tokens live for 1 primary wallet address so I can use it as a reference for tax reporting. I can lookup the addresses for things like Algofi’s vault, but for other things (Algofi and Folks Finance lending protocols are my real big issues) its difficult to dig in and figure out where those funds are stored. ASA Stats has been amazingly accurate when I’ve used it during the year (almost every day ) so was trying to see if there was a way to view addresses it had linked to my entered primary address (edited)
-
------
-
 ### Average APY for staking
 
 https://www.reddit.com/r/asastats/comments/rplci7/wold_be_great_to_know_the_average_apy_of_a_given/?utm_source=share&utm_medium=web2x&context=3
