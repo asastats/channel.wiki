@@ -2,13 +2,6 @@ The following user feature requests depend on the implementation of the ASA Stat
 
 -----
 
-### Average APY for staking
-
-https://www.reddit.com/r/asastats/comments/rplci7/wold_be_great_to_know_the_average_apy_of_a_given/?utm_source=share&utm_medium=web2x&context=3
-> After the blossoming of the defi dpace in algorand, I've some pools in Yieldly, some supplied assets in Algofi, governance and participation rewards. Would be great to kmow the average APY.
-
------
-
 ###  Borrowed values reversely calculated 
 
 https://www.reddit.com/r/asastats/comments/rvaxvg/comment/hr538vr/?utm_source=share&utm_medium=web2x&context=3
@@ -27,7 +20,11 @@ https://discord.com/channels/906917846754418770/908054304332603402/9338033874163
 
 ### Statistics for NFTs
 
-https://discord.com/channels/906917846754418770/908054304332603402/936501529601540136
+By Bankshelby in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/936501529601540136):
+
+> Can a statistics like this feature on asastats? Solely for the nfts. 
+
+
 
 -----
 
