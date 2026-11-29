@@ -2,12 +2,6 @@ The following user feature requests depend on the development and deployment of 
 
 -----
 
-### Use links as subsection headings in accordion
-
-https://discord.com/channels/906917846754418770/915342738201931836/935246341934841876
-
------
-
 ### Display mini asset icons in accordion view of LP pool pairings
 
 https://discord.com/channels/906917846754418770/915342738201931836/936277598919589991
@@ -15,19 +9,3 @@ https://discord.com/channels/906917846754418770/915342738201931836/9362775989195
 NOTE by ipaleka: this is a confirmed "design idea steal" and I'd be against its implementation in a related discussion.
 
 -----
-
-### Change ALGO/USD to logo/Symbol
-
-https://discord.com/channels/906917846754418770/915342738201931836/936712015735574578
-[example](https://trello.com/1/cards/61f44bbee084b13ba47ef242/attachments/61f44bd9d4d82b4940f771d8/previews/61f44bd9d4d82b4940f771de/download/unknown-1.png)
-
------
-
-### Move ALGO/USD to more prominent spot
-
-https://discord.com/channels/906917846754418770/915342738201931836/935245193412739082
-
->>New spot suggestion
-https://discord.com/channels/906917846754418770/915342738201931836/936713886781042699
-
-----
