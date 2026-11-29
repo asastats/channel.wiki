@@ -18,13 +18,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9584947697917
 
 -----
 
-### DeFi Utilization Rate Display / Calculator
-
-https://discord.com/channels/906917846754418770/908054304332603402/997131707390119936
-> A widget to display current utilization rate with the ability to modify values to recalculate said rate.
-
------
-
 ### Display token rewards and other stats for holding NFTs
 
 https://discord.com/channels/906917846754418770/908054304332603402/997565815312355338
@@ -160,31 +153,6 @@ By [DingusMungus](https://discord.com/channels/906917846754418770/90805430433260
 By SCN9A in [Discord](https://discord.com/channels/906917846754418770/910524302531649566/1205205449813659719):
 
 > If a user adds a pool address to the user-bundle functionality, say ASA Stats staking pool; is it correct to assume ASA Stats would bring the list of addresses in the pool, the number of addresses retrieved is limited to the maximum number of addresses per tier level. Hence a sort of ranking is there, presenting top 8 - 18 addresses in such pool by their total allocation? 
-
------
-
-### Ecosystem's projects directory
-
-By dankster1 in [Discord](https://discord.com/channels/906917846754418770/1257044414593761331/1257065151803429015)
-
-> From prior discussion: A widget idea:  similar 
-to  https://algorand.co/ecosystem/directory     - where asa stats users could view / access and sort every project without having to actually own the asset in their wallet with access to project info and tokenomics . Also, with the ability to sort and categorize projects based on project type as well as by  market cap, etc... (edited)
-
------
-
-### Verified by ASA Stats users
-
-By Algoworm in Discord DM
-
-> A user widget where ASA Stats users can place their reviews/opinions about some assets and/or projects. As emphasized by Algoworm, Pera verification is counterproductive as 90% of those verified projects are rug pulls.
-
------
-
-### Project Accounts on ASA Stats
-
-By Primus in [Discord](https://discordapp.com/channels/906917846754418770/908054304332603402/1294276455186042992):
-
-> A feature for Algorand Projects and other Crypto DApps to create official accounts on ASA Stats. Verified users with NFDs and portfolios that meet defined value thresholds can follow and message official project accounts and other users. Projects will also be able to target high-value users more accurately. Projects can also reward users for their attention in marketing campaigns.
 
 -----
 
