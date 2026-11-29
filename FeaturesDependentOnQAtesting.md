@@ -2,10 +2,3 @@ The following user feature requests depend on the development and deployment of 
 
 -----
 
-### Display mini asset icons in accordion view of LP pool pairings
-
-https://discord.com/channels/906917846754418770/915342738201931836/936277598919589991
-
-NOTE by ipaleka: this is a confirmed "design idea steal" and I'd be against its implementation in a related discussion.
-
------
