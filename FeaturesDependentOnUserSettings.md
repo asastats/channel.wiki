@@ -17,15 +17,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9296207026618
 
 -----
 
-### Provide link(s) for opt-out from ASA and dApps
-
-INTERNAL + pitofsuccess comment on Discord
-
-For example:
- `https://algoxnft.com/address/{{ address }}`
-
------
-
 ### Algo/USD price should be displayed together without using toggle
 
 https://discord.com/channels/906917846754418770/909644144635416626/936597836483670036
@@ -63,18 +54,6 @@ https://github.com/asastats/channel/discussions/140#discussioncomment-2980523
 https://discord.com/channels/906917846754418770/908054304332603402/1000894023562706954
 > the document title could include the currently loaded wallet(s) balance so the page doesn't have to stay on top to be able to track.
 ![unknown](https://user-images.githubusercontent.com/49662536/180668788-d22a74b3-1c2b-4c16-8abf-14bfb2bc2042.png)
-
------
-
-### Turn on and off borrowed amounts
-
-By @JTinvestsInYou in Twitter DM:
-
-> > > Hello! Just came to say I love the portfolio tracker! I am curious though, would it be easy enough to add a toggle to turn on and off borrowed amounts?
-
-> > Can you please explain what do you mean by toggling off borrowed amount? Do you mean of some kind of settings that will *hide* borrowed amounts and that way increase the accounts' total?
-
-> Yes just a button to be able to see the portfolio value with and without borrows included!
 
 -----
 
@@ -125,12 +104,6 @@ By kerrilija in Discord DM
 
 > Source for USD price should be a user settings, whether it is retrieved from an oracle, from ecosystem's USDC price, etc.
 
-
------
-
-### Choose whether address should be a link to Allo.info page or not
-
-INTERNAL REQUEST
 
 -----
 
