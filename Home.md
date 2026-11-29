@@ -18,7 +18,6 @@ Welcome ASA Stats Wiki
 - [Mockfolio](https://github.com/asastats/channel/wiki/FeaturesDependentOnMockfolio)  
 - [Marketing campaign](https://github.com/asastats/channel/wiki/FeaturesDependentOnMarketingCampaign)  
 - [Historic data](https://github.com/asastats/channel/wiki/FeaturesDependentOnHistoricData)  
-- [QA testing](https://github.com/asastats/channel/wiki/FeaturesDependentOnQAtesting)  
 - [Advanced bundles](https://github.com/asastats/channel/wiki/FeaturesDependentOnAdvanceBundles)
 - [API extensions](https://github.com/asastats/channel/wiki/FeaturesDependentOnAPI)
 - [Miscellaneous](https://github.com/asastats/channel/wiki/Miscellaneous)
