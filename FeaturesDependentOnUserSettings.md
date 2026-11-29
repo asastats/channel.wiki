@@ -90,9 +90,3 @@ By kerrilija in Discord DM
 
 > Source for USD price should be a user settings, whether it is retrieved from an oracle, from ecosystem's USDC price, etc.
 
-
------
-
-### Clear cache button
-
-https://github.com/asastats/channel/issues/842#issuecomment-1810008875
