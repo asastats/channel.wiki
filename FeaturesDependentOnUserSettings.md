@@ -17,20 +17,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9296207026618
 
 -----
 
-### Algo/USD price should be displayed together without using toggle
-
-https://discord.com/channels/906917846754418770/909644144635416626/936597836483670036
-> Can we make the "10 ALGO" display both ALGO and USD (i.e. 10 ALGO / 9.5 USD)? I'm lazy and don't really want to move the mouse to display the tooltip / use the ALGO-USD switch.
-
------
-
-### Charts placed between NFTs and ASAs on mobile
-
-https://discord.com/channels/906917846754418770/915342738201931836/954403523884359680
-> Personal preference but on mobile vertical I would like asa's and nft broken up with pie charts in the middle.
-
------
-
 ### Mask values with asterisk
 
 https://discord.com/channels/906917846754418770/908054304332603402/917518527483756594
