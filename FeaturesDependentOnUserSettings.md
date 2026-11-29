@@ -24,17 +24,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9175185274837
 
 -----
 
-### Preferred price per unit algorithm
-https://github.com/asastats/channel/discussions/140#discussioncomment-2980523
-> > > For me using the price from a pool that has got the biggest ASA-Algo liquidity sounds like the most logical approach.  
-
-> > Using some kind of mean or average from all of them can probably prevent some of the issues a single source can have (like if it has got the biggest liquidity, but that's just 25% of all liquidity)
-
-> Let it be a user setting then.
-
-
------
-
 ### Amount in the address page document's title
 
 https://discord.com/channels/906917846754418770/908054304332603402/1000894023562706954
@@ -83,10 +72,3 @@ By kerrilija in [Discord](https://discord.com/channels/906917846754418770/101498
 
 
 -----
-
-### Add different sources for USD price based on user's preferences
-
-By kerrilija in Discord DM
-
-> Source for USD price should be a user settings, whether it is retrieved from an oracle, from ecosystem's USDC price, etc.
-
