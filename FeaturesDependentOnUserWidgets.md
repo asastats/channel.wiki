@@ -90,18 +90,6 @@ By dankster1 in [Discord](https://discord.com/channels/906917846754418770/915342
 
 -----
 
-### Separate stablecoins and wrapped assets from ASAs
-
-By [@JerryShweet](https://twitter.com/JerryShweet) on [Twitter](https://twitter.com/JerryShweet/status/1646589554558640130):
-
-> Feature request for @asastatscom
->
-> Separate stablecoins or wrapped assets from ASAs, or create a different category for them instead of bundling them up with ASAs.
-> 
-> I know they're technically ASAs but... You know.
-
------
-
 ### Custom NFT collections
 
 By [moloch10](https://github.com/moloch10) in [GitHub](https://github.com/asastats/channel/issues/594):
