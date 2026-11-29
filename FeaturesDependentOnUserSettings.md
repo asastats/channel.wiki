@@ -2,13 +2,6 @@ The following user feature requests depend on the implementation of the user set
 
 -----
 
-### Hide ASA user selects
-
-https://discord.com/channels/906917846754418770/908054304332603402/929620702661869601
-> A check box should be available to hide some ASA ID
-
------
-
 ### Hide ASA having value below specified amount in ALGO
 
 https://discord.com/channels/906917846754418770/908054304332603402/929620702661869601
