@@ -2,29 +2,6 @@ The following user feature requests depend on the implementation of the user set
 
 -----
 
-### Hide ASA having value below specified amount in ALGO
-
-https://discord.com/channels/906917846754418770/908054304332603402/929620702661869601
-
-> A check box should be available to display some Asa that are below a specific amount of algo.. For example if an Asa is below 1 algo, if user check the box it will hide all the ASA that below 1algo in value. But this should be an optional. 
-
------
-
-### Mask values with asterisk
-
-https://discord.com/channels/906917846754418770/908054304332603402/917518527483756594
-> Is it possible to have a button that replaces/hide the amounts with  many * like many other portofolios do? 
-
------
-
-### Amount in the address page document's title
-
-https://discord.com/channels/906917846754418770/908054304332603402/1000894023562706954
-> the document title could include the currently loaded wallet(s) balance so the page doesn't have to stay on top to be able to track.
-![unknown](https://user-images.githubusercontent.com/49662536/180668788-d22a74b3-1c2b-4c16-8abf-14bfb2bc2042.png)
-
------
-
 ### ASA circulating supply information
 
 By Maru the Cat in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1021862793781198868):
@@ -50,18 +27,5 @@ By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/90805
 By Grinnmarr in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1123379431801622528):
 
 > I would love the ability to toggle off proxy pools.
-
-
------
-
-### Define at least two ways how large amounts in the header should be truncated
-
-By kerrilija in [Discord](https://discord.com/channels/906917846754418770/1014986999578505258/1026571377765007430):
-
-> Suggestion - thousand rounding. 
-> 
-> Everything on the left side should be rounded for better visibility, 11.4M in this example. When we expand ASA there should be the exact amount since there is more space for long numbers.
-<img src="https://github.com/asastats/channel/assets/49662536/a9e57562-ed99-4a4a-8713-20e249d48876" width="400">
-
 
 -----
