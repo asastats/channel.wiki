@@ -31,10 +31,3 @@ https://discord.com/channels/906917846754418770/915342738201931836/9352451934127
 https://discord.com/channels/906917846754418770/915342738201931836/936713886781042699
 
 ----
-
-### First accordion initially opened
-
-https://discord.com/channels/906917846754418770/910524302531649566/942164235952218112
-> I am thinking, what about to initially have the first accordion opened
-
------
