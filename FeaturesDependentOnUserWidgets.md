@@ -29,30 +29,11 @@ NOTE from ipaleka: "we would prefer a common widget for all providers if possibl
 
 -----
 
-### Display top X accounts in a pool/farm
-
-https://discord.com/channels/906917846754418770/908054304332603402/995038655125127391
-> I'd love it if you added a feature where you could see the top X accounts in any of the Humble Pools/Farms
-
-https://discord.com/channels/906917846754418770/908054304332603402/997867711990354032
-> We'll decide about the exact implementation during the development, but as it seems now, a common widget for all providers sounds like the best fit. A user will probably be able to select one or multiple providers, set that `X` value, and then on the address page those top X will be shown - either in the related asset's section or on top/bottom, or maybe only if user participates in the pool/farm (like a distribution section).
-
------
-
 ### A widget with a total number of NFTs, NFDs, and other selectable entries 
 
 by @pin.algo on [Twitter](https://twitter.com/pin_algo/status/1606365330921918464):
 > Excellent to see the division here. ... @asastatscom take note.  Very convenient for those of us that are invested in 
 [@NFDomains](https://twitter.com/NFDomains)
-
-
------
-
-### Display top asset holders 
-
-By [OUIchef](https://twitter.com/timmyl3g3nd) on [Twitter](https://twitter.com/timmyl3g3nd/status/1614040051066994689): 
-> @asastatscom since you have the best asset tracker I think it would be a good idea to have a top holders section. Algoexplorers is pointless once tokens move to lp or staking contracts.
-
 
 -----
 
@@ -66,13 +47,3 @@ By [moloch10](https://github.com/moloch10) in [GitHub](https://github.com/asasta
 
 > Would be great to do the same on Stats so that they can be showcased as desired and not just spread out across numerous "meaningless" collection groupings / accordions.
 
-
------
-
-### Create a bundle from ...
-
-#### ... pool's top contributors
-
-By SCN9A in [Discord](https://discord.com/channels/906917846754418770/910524302531649566/1205205449813659719):
-
-> If a user adds a pool address to the user-bundle functionality, say ASA Stats staking pool; is it correct to assume ASA Stats would bring the list of addresses in the pool, the number of addresses retrieved is limited to the maximum number of addresses per tier level. Hence a sort of ranking is there, presenting top 8 - 18 addresses in such pool by their total allocation? 
