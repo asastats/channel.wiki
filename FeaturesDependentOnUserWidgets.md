@@ -39,15 +39,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9978677119903
 
 -----
 
-### List of opt-ins in various dapps
-
-https://discord.com/channels/906917846754418770/915342738201931836/1017027804774281227
-> "captivated" algo:
-> 
-> Could we add a functionality that would provide us a list of opt-ins in various dapps that we made? Maybe include it in paid tier?
-
------
-
 ### Spreadsheet-like presentation of addresses and their ASAs
 
 by jasonl999 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1028785949167067206)
