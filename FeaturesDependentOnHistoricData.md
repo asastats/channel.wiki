@@ -12,28 +12,9 @@ https://www.reddit.com/r/asastats/comments/rvaxvg/comment/hr538vr/?utm_source=sh
 
 -------
 
-### Add chart directly in the token section
-
-https://discord.com/channels/906917846754418770/908054304332603402/933803387416350762
-
------
-
 ### Statistics for NFTs
 
 By Bankshelby in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/936501529601540136):
 
 > Can a statistics like this feature on asastats? Solely for the nfts. 
 
-
-
------
-
-### Emphasize in red/green color significant price change between refreshes
-
-https://discord.com/channels/906917846754418770/908054304332603402/963455190407708712
-> If price movement between two refreshes is bigger than let's say 1% or 2%, the row containing affected ASA/ASA's could flash red(or green) and then fade out to standard appearance. Adding an asterisk to the row could also be a solution.
-
-> This could save time for a user when his total balance suddenly changes significantly, and you have to manually find which ASA was the cause. 
-
-https://discord.com/channels/906917846754418770/910524302531649566/1199705892308922378
-> Hi, im not sure if anyone has suggested this widget idea but was wondering if there could be a widget that shows warning or indicator for each asa if there is a major liquidity event or massive token purchase or sell off. Something like algoscout does but integrated
