@@ -85,28 +85,6 @@ By [moloch10](https://github.com/moloch10) in [GitHub](https://github.com/asasta
 
 -----
 
-### Account's participation data
-
-By [django.algo](https://discord.com/channels/906917846754418770/908054304332603402/1166731573790519376):
-
-> What are the chances of asa stats implenting consensus participation statistics?  I realize it may be a bit out of scope. 
-
-> Is the account online for participation, vote count, proposal count, potentially a list showing all account statistics
-
-> If online, display stats like
-
-> Blocks Proposed: 50
-> Blocks Voted:  2000
-
-By DingusMungus in [Discord](https://discord.com/channels/906917846754418770/908054330265960478/1360902856689057942):
-> No I am running my own node in a VPS
-
-By robbie in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1332341083472138311):
-
-> Is it possible to count ALGO that we have accumulated via consensus in folks escrow accounts? (maybe it is already). Happy to dm an example account.
-
------
-
 ### Create a bundle from ...
 
 #### ... pool's top contributors
