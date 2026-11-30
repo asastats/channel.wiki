@@ -72,14 +72,6 @@ By [OUIchef](https://twitter.com/timmyl3g3nd) on [Twitter](https://twitter.com/t
 
 -----
 
-### ASA Stats announcements/news
-
-By dankster1 in [Discord](https://discord.com/channels/906917846754418770/915342738201931836/1080995942540509205):
-
-> Also, would there be a benefit to have ASA Stats announcements right on the ASA Stats main page so they can never be missed? Though I think cluttering the page could be bad as well.  It could make the project look more alive and active and maybe get more people to participate by engaging with the content?
-
------
-
 ### Custom NFT collections
 
 By [moloch10](https://github.com/moloch10) in [GitHub](https://github.com/asastats/channel/issues/594):
@@ -112,15 +104,6 @@ By DingusMungus in [Discord](https://discord.com/channels/906917846754418770/908
 By robbie in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1332341083472138311):
 
 > Is it possible to count ALGO that we have accumulated via consensus in folks escrow accounts? (maybe it is already). Happy to dm an example account.
-
------
-
-### Governors (and other users) alerts
-
-By [DingusMungus](https://discord.com/channels/906917846754418770/908054304332603402/1199869638146797642):
-
-> Can the site alert ASA Stats govs of required actions in the app itself? That way folks who are not in discord very often can see alerts.
-> so far it has only been the staking move, but gov seat voting, subscriptions, widget approval, and other tier related updates will be a thing in the near future. 
 
 -----
 
