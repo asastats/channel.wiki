@@ -39,13 +39,6 @@ https://discord.com/channels/906917846754418770/908054304332603402/9978677119903
 
 -----
 
-### Spreadsheet-like presentation of addresses and their ASAs
-
-by jasonl999 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1028785949167067206)
-> one thing I'd like to see is a crosstab spreadsheet like thing that shows address as columns, and ASAs as rows.  So at a glance you can see which addresses have which ASAs. 
-
------
-
 ### A widget with a total number of NFTs, NFDs, and other selectable entries 
 
 by @pin.algo on [Twitter](https://twitter.com/pin_algo/status/1606365330921918464):
