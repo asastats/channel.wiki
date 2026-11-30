@@ -141,11 +141,3 @@ By [DingusMungus](https://discord.com/channels/906917846754418770/90805430433260
 By SCN9A in [Discord](https://discord.com/channels/906917846754418770/910524302531649566/1205205449813659719):
 
 > If a user adds a pool address to the user-bundle functionality, say ASA Stats staking pool; is it correct to assume ASA Stats would bring the list of addresses in the pool, the number of addresses retrieved is limited to the maximum number of addresses per tier level. Hence a sort of ranking is there, presenting top 8 - 18 addresses in such pool by their total allocation? 
-
------
-
-### Pie chart that displays bundle's wallet values
-
-By motuwagon in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1357469130676244600):
-
-> Can there be another pie chart that displays wallets value.  If I load 5 wallets, a 5 slice chart would show  percent value  of each wallet in Algo.
