@@ -72,16 +72,6 @@ By [OUIchef](https://twitter.com/timmyl3g3nd) on [Twitter](https://twitter.com/t
 
 -----
 
-### User's tokens staking/farming available options
-
-By sealab2022 in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/1085316093712793733):
-
-> Any chance we could see staking links for tokens? Just like a little icon by the external links? I just figure you already track it anyways, why not leverage the intel to benefit your daily users who are unaware of the stake as well.
-> 
-> Sort of, but not really like an advert, just like you have icon links at the bottom for every asa to see price data, maybe showing one or more icons that link to active stakes for each coin as well. That way people who are not staked are made aware when they look at their wallet in your app. It doesn't have to be anything more than a link when the coin is expanded. I guess you could show an asterisk or something to let people know they have unstaked coins, but not sure if thats too intrusive on devs/users.
-
------
-
 ### ASA Stats announcements/news
 
 By dankster1 in [Discord](https://discord.com/channels/906917846754418770/915342738201931836/1080995942540509205):
