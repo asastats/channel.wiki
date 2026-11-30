@@ -2,16 +2,6 @@ The following user feature requests depend on the implementation of the ASA Stat
 
 -----
 
-###  Borrowed values reversely calculated 
-
-https://www.reddit.com/r/asastats/comments/rvaxvg/comment/hr538vr/?utm_source=share&utm_medium=web2x&context=3
-
-> should the way borrow values are calculated be reversed? 
-
-> That's actually a good point about reversing the swap direction for calculating negative borrow values.
-
--------
-
 ### Statistics for NFTs
 
 By Bankshelby in [Discord](https://discord.com/channels/906917846754418770/908054304332603402/936501529601540136):
