@@ -26,16 +26,3 @@ https://discord.com/channels/906917846754418770/908054304332603402/9261404577533
 > A widget to display token rewards and other stats that some NFT projects payout for holding. 
 
 NOTE from ipaleka: "we would prefer a common widget for all providers if possible."
-
------
-
-### Custom NFT collections
-
-By [moloch10](https://github.com/moloch10) in [GitHub](https://github.com/asastats/channel/issues/594):
-
-> I collect NFTs not just based on their official collection.
-
-> I have my own dashboard where I can group them according to my own definitions.
-
-> Would be great to do the same on Stats so that they can be showcased as desired and not just spread out across numerous "meaningless" collection groupings / accordions.
-
