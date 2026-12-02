@@ -15,7 +15,6 @@ Welcome ASA Stats Wiki
 
 - [User widgets](https://github.com/asastats/channel/wiki/FeaturesDependentOnUserWidgets)  
 - [Marketing campaign](https://github.com/asastats/channel/wiki/FeaturesDependentOnMarketingCampaign)  
-- [Historic data](https://github.com/asastats/channel/wiki/FeaturesDependentOnHistoricData)  
 - [Miscellaneous](https://github.com/asastats/channel/wiki/Miscellaneous)
 
 ## Community rewards
