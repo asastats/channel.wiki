@@ -9,12 +9,6 @@ Welcome ASA Stats Wiki
 - Learn about [ASA Stats Token utilization](https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization)
 
 
-## Project Development
-
-[Dependent feature requests](https://github.com/asastats/channel/wiki/DependentFeatures) page contains users' feature requests which require software functionality yet to be developed and implemented in ASA Stats. These include: 
-
-- [Miscellaneous](https://github.com/asastats/channel/wiki/Miscellaneous)
-
 ## Community rewards
 
 - Learn about [ASA Stats community rewards process](https://github.com/asastats/channel/discussions/405)  
