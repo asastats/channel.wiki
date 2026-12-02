@@ -13,7 +13,6 @@ Welcome ASA Stats Wiki
 
 [Dependent feature requests](https://github.com/asastats/channel/wiki/DependentFeatures) page contains users' feature requests which require software functionality yet to be developed and implemented in ASA Stats. These include: 
 
-- [User widgets](https://github.com/asastats/channel/wiki/FeaturesDependentOnUserWidgets)  
 - [Miscellaneous](https://github.com/asastats/channel/wiki/Miscellaneous)
 
 ## Community rewards
