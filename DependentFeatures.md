@@ -2,5 +2,4 @@ The following pages list users' requested features which depend on some other fu
 
 [User widgets](FeaturesDependentOnUserWidgets)
 
-[Marketing campaign](FeaturesDependentOnMarketingCampaign)
  
