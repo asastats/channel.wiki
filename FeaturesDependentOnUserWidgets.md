@@ -29,14 +29,6 @@ NOTE from ipaleka: "we would prefer a common widget for all providers if possibl
 
 -----
 
-### A widget with a total number of NFTs, NFDs, and other selectable entries 
-
-by @pin.algo on [Twitter](https://twitter.com/pin_algo/status/1606365330921918464):
-> Excellent to see the division here. ... @asastatscom take note.  Very convenient for those of us that are invested in 
-[@NFDomains](https://twitter.com/NFDomains)
-
------
-
 ### Custom NFT collections
 
 By [moloch10](https://github.com/moloch10) in [GitHub](https://github.com/asastats/channel/issues/594):
