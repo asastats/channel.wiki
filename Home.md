@@ -9,6 +9,18 @@ Welcome ASA Stats Wiki
 - Learn about [ASA Stats Token utilization](https://github.com/asastats/channel/wiki/ASA-Stats-Token-utilization)
 
 
+## Project development
+
+The website and the user widgets are open source, and contributions are welcome:
+
+- [asastats/frontend](https://github.com/asastats/frontend): the ASA Stats website
+- [asastats/widgets](https://github.com/asastats/widgets): the user widgets
+
+Fork the repository, make your change and open a pull request.
+
+The backend is not public. For anything about prices, valuations, supported dApps or the CSV export, [open an issue in this channel](https://github.com/asastats/channel/issues/new/choose): a bug report, a feature request or a custom issue.
+
+
 ## Community rewards
 
 - Learn about [ASA Stats community rewards process](https://github.com/asastats/channel/discussions/405)  
@@ -20,7 +32,4 @@ Welcome ASA Stats Wiki
 
 
 ## Glossary
-* [The ASA Stats Glossary](https://github.com/asastats/channel/wiki/Glossary) provides definitions and explanations of key terms related to the ASA Stats project and its functionalities. 
-
-
-
+* [The ASA Stats Glossary](https://github.com/asastats/channel/wiki/Glossary) provides definitions and explanations of key terms related to the ASA Stats project and its functionalities.
