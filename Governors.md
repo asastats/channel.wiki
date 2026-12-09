@@ -59,7 +59,7 @@ dingusmungus ~~sealab2022~~ /  / [Update 2023-03-31](https://github.com/asastats
 DK+-x /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 q2ev /  / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 sensorium / [@Sensoriumx](https://github.com/Sensoriumx) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
- / [@Algoworm](https://github.com/Algoworm) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
+Algoworm / [@Algoworm](https://github.com/Algoworm) / [Update 2023-03-31](https://github.com/asastats/dao-discussion/discussions/16)  
 UltimateSideQuest /  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discussions/17)  
 robbie / [@fifthrace](https://github.com/fifthrace)  / [Update 2023-07-28](https://github.com/asastats/dao-discussion/discussions/17)  
 dankster1 / [@DanksterASAStats](https://github.com/DanksterASAStats) / [Update 2024-09-06](https://github.com/asastats/dao-discussion/discussions/18)  
