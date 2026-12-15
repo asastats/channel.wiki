@@ -4,11 +4,16 @@ This page lists candidates for the ASA Stats DAO governors, as well as candidate
 
 ### ASA Stats community
 
+FoggyFinder  
+
   
 ### Algorand community
 
 
 ## Candidates for governors seat votes update 
+
+RandomTask  
+Tishka  
 
 ## Description
 
